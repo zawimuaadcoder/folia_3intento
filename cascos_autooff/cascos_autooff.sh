@@ -2,10 +2,10 @@
 # Si los cascos no suenan ni graban durante X minutos, los desconecta del Bluetooth.
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
 NOMBRE="${CASCOS_NOMBRE:-CH720}"
-MINUTOS="${CASCOS_MINUTOS:-15}"
 DIR="$HOME/.cascos-autooff"
 idle=0
 while true; do
+  MINUTOS=$(cat "$DIR/minutos" 2>/dev/null | tr -dc 0-9); MINUTOS=${MINUTOS:-15}
   estado=$("$DIR/audio_estado" "$NOMBRE")
   if [ "$estado" = "idle" ]; then idle=$((idle + 1)); else idle=0; fi
   if [ "$idle" -ge "$MINUTOS" ]; then
