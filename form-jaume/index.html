@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Unas preguntas rápidas | MHFC</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#F8FAFC">
+<link rel="icon" href="/assets/logo-mark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Inter;src:url(/assets/inter-var.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--bg:#F8FAFC;--ink:#0F172A;--muted:#475569;--line:#E2E8F0;--soft:#F1F5F9;--blue:#2563EB;--dot:#94A3B8}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,textarea{font:inherit;color:inherit}
+.app{min-height:100dvh;max-width:520px;margin:0 auto;display:flex;flex-direction:column;padding:28px 24px calc(32px + env(safe-area-inset-bottom))}
+.screen{flex:1;display:flex;flex-direction:column}
+.screen[hidden]{display:none}
+.top{display:flex;align-items:center;justify-content:space-between}
+.chip{font-size:13px;font-weight:500;color:var(--muted);background:var(--soft);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+.center{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center;padding:24px 0}
+.who{display:flex;flex-direction:column;align-items:center;gap:14px}
+.tag{font-size:13px;font-weight:600;color:var(--muted);background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+h1{margin:0;font-size:34px;line-height:1.1;font-weight:700;letter-spacing:-.02em}
+.lead{margin:0;font-size:17px;line-height:1.5;color:var(--muted);max-width:320px}
+.btn{width:100%;height:56px;border:0;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:17px;cursor:pointer;transition:opacity .15s,transform .1s}
+.btn:active{transform:scale(.98)}
+.btn:disabled{opacity:.35;cursor:default}
+.btn:focus-visible,.opt:focus-visible,.back:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.hint{font-size:13px;color:var(--muted);text-align:center}
+.bar{display:flex;align-items:center;gap:14px}
+.back{width:44px;height:44px;flex:none;border-radius:999px;border:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.back:disabled{opacity:.3;cursor:default}
+.track{flex:1;height:6px;border-radius:999px;background:var(--line);overflow:hidden}
+.fill{height:100%;background:var(--ink);border-radius:999px;width:0;transition:width .35s ease}
+.count{font-size:13px;font-weight:600;color:var(--muted);min-width:48px;text-align:right}
+.q{display:flex;flex-direction:column;gap:28px;margin-top:28px;flex:1}
+.say{display:flex;align-items:flex-end;gap:10px}
+.say svg{flex:none}
+.say-col{display:flex;flex-direction:column;gap:6px;min-width:0}
+.say-name{font-size:12px;font-weight:600;color:var(--muted)}
+.bubble{background:#fff;border:1px solid var(--line);border-radius:18px 18px 18px 6px;padding:10px 14px;font-size:15px;line-height:1.4;min-height:41px;display:flex;align-items:center}
+.dots{display:inline-flex;gap:4px;align-items:center;height:21px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--dot);animation:dotb 1s infinite ease-in-out}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes dotb{0%,80%,100%{opacity:.35;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}
+.qtitle{margin:0;font-size:28px;line-height:1.2;font-weight:700;letter-spacing:-.02em;display:block}
+.sub{margin:-18px 0 0;font-size:14px;color:var(--muted)}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{width:100%;min-height:56px;display:flex;align-items:center;gap:14px;padding:10px 16px;border-radius:16px;background:#fff;border:1px solid var(--line);font-size:17px;font-weight:500;text-align:left;cursor:pointer;transition:border-color .15s}
+.opt .k{width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex:none;background:var(--soft);color:var(--muted)}
+.opt .l{flex:1}
+.opt .ck{visibility:hidden}
+.opt[aria-pressed="true"]{border:2px solid var(--ink);padding:9px 15px}
+.opt[aria-pressed="true"] .k{background:var(--ink);color:#fff}
+.opt[aria-pressed="true"] .ck{visibility:visible}
+.field{width:100%;border:2px solid var(--line);border-radius:16px;background:#fff;padding:16px;font-size:17px;line-height:1.5;resize:none;outline:none;transition:border-color .15s}
+.field:focus{border-color:var(--ink)}
+textarea.field{min-height:132px}
+.field::placeholder{color:#64748B}
+.spacer{flex:1}
+.err{color:#B91C1C;font-size:14px;text-align:center;margin:0 0 12px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.fade{animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.dots i,.fade{animation:none}.fill{transition:none}}
+</style>
+</head>
+<body>
+<main class="app">
+
+<section class="screen" id="welcome">
+<div class="top">
+<img src="/assets/logo-mark.svg" width="40" height="40" alt="MHFC">
+<span class="chip">6 min</span>
+</div>
+<div class="center">
+<div class="who">
+<svg role="img" aria-label="Asistente de Zawi" width="156" height="150" viewBox="0 0 120 116"><path d="M60 6C90 6 114 28 114 60C114 92 90 112 58 112C26 112 6 90 6 60C6 30 30 6 60 6Z" fill="#2563EB"/><path d="M46 44L41 64M72 44L67 64" stroke="#fff" stroke-width="10" stroke-linecap="round"/></svg>
+<span class="tag">Asistente de Zawi</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;align-items:center">
+<h1>Buenas bro</h1>
+<p class="lead">Son 18 preguntas rápidas para conocerte mejor y ver qué te encaja. Contesta tal cual te salga</p>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:14px">
+<button class="btn" type="button" id="start">Empezar</button>
+<span class="hint">Una pregunta por pantalla, sin prisa</span>
+</div>
+</section>
+
+<section class="screen" id="quiz" hidden>
+<div class="bar">
+<button class="back" type="button" id="back" aria-label="Volver"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="track" aria-hidden="true"><div class="fill" id="fill"></div></div>
+<span class="count" id="count"></span>
+</div>
+<form class="q" id="qform" novalidate>
+<div class="say">
+<svg aria-hidden="true" width="52" height="50" viewBox="0 0 120 116"><path d="M60 6C90 6 114 28 114 60C114 92 90 112 58 112C26 112 6 90 6 60C6 30 30 6 60 6Z" fill="#2563EB"/><path d="M46 44L41 64M72 44L67 64" stroke="#fff" stroke-width="10" stroke-linecap="round"/></svg>
+<div class="say-col"><span class="say-name">Asistente de Zawi</span><div class="bubble" id="bubble" aria-live="polite"></div></div>
+</div>
+<div id="qbody" class="fade" style="display:flex;flex-direction:column;gap:28px"></div>
+<input class="hp" type="text" name="website" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="spacer"></div>
+<p class="err" id="err" role="alert" hidden></p>
+<button class="btn" type="submit" id="next">Siguiente</button>
+</form>
+</section>
+
+<section class="screen" id="done" hidden>
+<div style="height:6px;border-radius:999px;background:var(--ink)"></div>
+<div class="center">
+<div class="who">
+<svg role="img" aria-label="Asistente de Zawi contento" width="156" height="150" viewBox="0 0 120 116"><path d="M60 6C90 6 114 28 114 60C114 92 90 112 58 112C26 112 6 90 6 60C6 30 30 6 60 6Z" fill="#2563EB"/><path d="M32 58Q42 44 52 58M64 58Q74 44 84 58" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round"/></svg>
+<span class="tag">Asistente de Zawi</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;align-items:center">
+<h1>Listo bro, gracias</h1>
+<p class="lead">Lo miro con calma y te escribo por WhatsApp con lo que creo que te encaja</p>
+</div>
+</div>
+<span class="hint">Ya puedes cerrar esta página</span>
+</section>
+
+</main>
+<script>
+(function () {
+  var Q = [
+    { t: 'text', q: 'Cuántos años tienes', say: 'Empezamos por lo fácil', ph: 'Tu edad', input: 'numeric' },
+    { t: 'text', q: 'A qué te dedicas ahora', say: 'Aparte de la cuenta', ph: 'Escribe aquí' },
+    { t: 'long', q: 'Por qué empezaste la cuenta', say: 'Me interesa tu historia' },
+    { t: 'one', q: 'Cuánta gente ve tus historias', say: 'Esto yo no lo veo desde fuera', o: ['Menos de 300', 'De 300 a 1.000', 'De 1.000 a 3.000', 'Más de 3.000'] },
+    { t: 'one', q: 'Cuántas historias subes al día', say: 'Más o menos, no hace falta exacto', o: ['Casi ninguna', 'De 1 a 3', 'De 4 a 10', 'Más de 10'] },
+    { t: 'one', q: 'Te escriben por privado', say: 'Tranqui, aquí no hay respuesta mala', o: ['Casi nunca', 'Alguna vez a la semana', 'Cada día'] },
+    { t: 'long', q: 'Qué es lo que más te preguntan', say: 'Con una frase vale' },
+    { t: 'one', q: 'Alguien te ha preguntado si tienes una formación o algo de pago', say: 'Esto me dice mucho', o: ['Nunca', 'Alguna vez', 'Bastantes veces'] },
+    { t: 'one', q: 'Por qué no has sacado nada tuyo todavía', say: 'Sé sincero, es lo más normal', o: ['No sé qué vender', 'No sé por dónde empezar', 'Me falta tiempo', 'Creo que tengo poca audiencia'] },
+    { t: 'long', q: 'Qué es lo que más te gusta enseñar', say: 'Con una frase vale, sin pensarlo mucho' },
+    { t: 'long', q: 'A quién te gustaría ayudar', say: 'Piensa en una persona concreta' },
+    { t: 'one', q: 'Has ayudado ya a alguien con esto', say: 'Aunque sea a un colega', o: ['Sí y tengo resultados', 'Sí pero sin pruebas', 'Todavía no'] },
+    { t: 'one', q: 'Has vendido algo alguna vez por internet', say: 'Cualquier cosa cuenta', o: ['Nunca', 'Colaboraciones o afiliados', 'Algo mío'] },
+    { t: 'one', q: 'Cuántas horas a la semana le puedes meter', say: 'Siendo realista', o: ['Menos de 5', 'De 5 a 10', 'Más de 10'] },
+    { t: 'one', q: 'Cuánto te gustaría ganar al mes con esto', say: 'Sin vergüenza bro', o: ['Menos de 1.000 €', 'De 1.000 a 3.000 €', 'Más de 3.000 €'] },
+    { t: 'many', q: 'Qué te ves haciendo', say: 'Puedes marcar varias', o: ['Directos', 'Llamadas con gente interesada', 'Grabar una clase y ya', 'Que todo vaya por mensajes'] },
+    { t: 'one', q: 'Cuánto estarías dispuesto a invertir ahora mismo para tenerlo montado', say: 'Es para saber por dónde tirar', o: ['Menos de 300 €', 'De 300 a 700 €', 'De 700 a 1.500 €', 'Más de 1.500 €'] },
+    { t: 'long', q: 'Algo más que quieras contarme', say: 'Esta es opcional y la última', optional: true }
+  ];
+  var KEY = 'form-jaume-v1';
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var st = { i: 0, a: {} };
+  try { var saved = JSON.parse(localStorage.getItem(KEY) || 'null'); if (saved && saved.a) st = saved; } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var welcome = $('welcome'), quiz = $('quiz'), done = $('done');
+  var bubble = $('bubble'), body = $('qbody'), next = $('next'), err = $('err');
+  var timers = [];
+  function clearTimers() { timers.forEach(function (t) { clearTimeout(t); clearInterval(t); }); timers = []; }
+
+  function type(text) {
+    clearTimers();
+    if (reduce) { bubble.textContent = text; return; }
+    bubble.innerHTML = '<span class="dots" aria-label="Escribiendo"><i></i><i></i><i></i></span>';
+    timers.push(setTimeout(function () {
+      var n = 0; bubble.textContent = '';
+      var iv = setInterval(function () {
+        n++; bubble.textContent = text.slice(0, n);
+        if (n >= text.length) clearInterval(iv);
+      }, 30);
+      timers.push(iv);
+    }, 900));
+  }
+
+  function valueOf(i) { return st.a[i]; }
+  function ready() {
+    var q = Q[st.i], v = valueOf(st.i);
+    if (q.optional) return true;
+    if (q.t === 'many') return Array.isArray(v) && v.length > 0;
+    return typeof v === 'string' && v.trim().length > 0;
+  }
+  function refresh() { next.disabled = !ready(); }
+
+  function render() {
+    var q = Q[st.i];
+    $('fill').style.width = Math.round((st.i / Q.length) * 100) + '%';
+    $('count').textContent = (st.i + 1) + ' de ' + Q.length;
+    $('back').disabled = st.i === 0;
+    err.hidden = true;
+    next.textContent = st.i === Q.length - 1 ? 'Enviar' : 'Siguiente';
+    type(q.say);
+    body.classList.remove('fade'); void body.offsetWidth; body.classList.add('fade');
+    body.innerHTML = '';
+    var id = 'q' + st.i;
+    var title = document.createElement(q.t === 'one' || q.t === 'many' ? 'h1' : 'label');
+    title.className = 'qtitle'; title.textContent = q.q; title.id = id + 't';
+    if (title.tagName === 'LABEL') title.htmlFor = id;
+    body.appendChild(title);
+    if (q.t === 'many') { var s = document.createElement('p'); s.className = 'sub'; s.textContent = 'Puedes elegir varias'; body.appendChild(s); }
+
+    if (q.t === 'one' || q.t === 'many') {
+      var box = document.createElement('div'); box.className = 'opts'; box.setAttribute('role', 'group'); box.setAttribute('aria-labelledby', id + 't');
+      q.o.forEach(function (label, k) {
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'opt';
+        var on = q.t === 'one' ? valueOf(st.i) === label : (valueOf(st.i) || []).indexOf(label) > -1;
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.innerHTML = '<span class="k"></span><span class="l"></span><svg class="ck" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>';
+        b.querySelector('.k').textContent = String.fromCharCode(65 + k);
+        b.querySelector('.l').textContent = label;
+        b.addEventListener('click', function () {
+          if (q.t === 'one') {
+            st.a[st.i] = label; save();
+            Array.prototype.forEach.call(box.children, function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
+            refresh();
+            var at = st.i;
+            timers.push(setTimeout(function () { if (st.i === at) go(1); }, 380));
+          } else {
+            var arr = (st.a[st.i] || []).slice(), p = arr.indexOf(label);
+            if (p > -1) arr.splice(p, 1); else arr.push(label);
+            st.a[st.i] = arr; save();
+            b.setAttribute('aria-pressed', p > -1 ? 'false' : 'true');
+            refresh();
+          }
+        });
+        box.appendChild(b);
+      });
+      body.appendChild(box);
+    } else {
+      var f = document.createElement(q.t === 'long' ? 'textarea' : 'input');
+      f.className = 'field'; f.id = id; f.placeholder = q.ph || 'Escribe aquí';
+      if (q.t === 'long') f.rows = 4; else { f.type = 'text'; f.autocomplete = 'off'; }
+      if (q.input) f.inputMode = q.input;
+      f.maxLength = q.t === 'long' ? 1200 : 160;
+      f.value = valueOf(st.i) || '';
+      f.addEventListener('input', function () { st.a[st.i] = f.value; save(); refresh(); });
+      if (q.t === 'long') f.addEventListener('keydown', function (e) { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); submit(); } });
+      body.appendChild(f);
+      setTimeout(function () { try { f.focus({ preventScroll: true }); } catch (e) {} }, 50);
+    }
+    refresh();
+  }
+
+  function go(d) {
+    if (d > 0 && !ready()) return;
+    if (d > 0 && st.i === Q.length - 1) return send();
+    st.i = Math.max(0, Math.min(Q.length - 1, st.i + d)); save(); render();
+    window.scrollTo(0, 0);
+  }
+  function submit() { go(1); }
+
+  function send() {
+    next.disabled = true; next.textContent = 'Enviando…'; err.hidden = true;
+    var answers = Q.map(function (q, i) { var v = st.a[i]; return { q: q.q, a: Array.isArray(v) ? v.join(', ') : (v || '') }; });
+    fetch('/api/form-jaume', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ answers: answers, website: $('website').value }) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) throw new Error(j.message || 'Error'); }); })
+      .then(function () {
+        clearTimers();
+        try { localStorage.removeItem(KEY); } catch (e) {}
+        quiz.hidden = true; done.hidden = false; window.scrollTo(0, 0);
+      })
+      .catch(function (e) {
+        err.textContent = (e && e.message && e.message !== 'Failed to fetch') ? e.message : 'No se ha podido enviar. Prueba otra vez en un momento.';
+        err.hidden = false; next.disabled = false; next.textContent = 'Enviar';
+      });
+  }
+
+  $('start').addEventListener('click', function () { welcome.hidden = true; quiz.hidden = false; render(); });
+  $('back').addEventListener('click', function () { go(-1); });
+  $('qform').addEventListener('submit', function (e) { e.preventDefault(); submit(); });
+  if (st.i > 0) $('start').textContent = 'Seguir donde lo dejé';
+})();
+</script>
+</body>
+</html>
