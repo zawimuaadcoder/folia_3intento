@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Páginas web para negocios · José Martínez</title>
+<link rel="icon" href="../assets/logo-mark.svg" type="image/svg+xml">
+<link rel="canonical" href="https://mhfcleads.com/paginas-web/">
+<meta name="description" content="Diseño la web de su negocio en 48 horas, con muestra gratis antes de pagar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#03111C;--muted:#55606a;--line:#e6e8eb;--soft:#f3f4f6;--blue:#1159FF;--blue-d:#0b45cc;--dark:#101112;--wa:#1fa855}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.035em;line-height:1.02;font-weight:600}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;padding:12px 18px;border-radius:4px;transition:background .15s}
+.btn.blue{background:var(--blue);color:#fff}.btn.blue:hover{background:var(--blue-d)}
+.btn.grey{background:var(--soft);color:var(--ink)}.btn.grey:hover{background:#e8eaee}
+.btn svg{width:18px;height:18px;flex:none}
+/* top + nav */
+.top{background:var(--dark);color:#f5f5f5;font-size:13px;text-align:center;padding:9px 16px}
+.top b{background:#fff;color:var(--dark);font-size:10px;font-weight:700;padding:2px 7px;border-radius:2px;margin-right:10px;letter-spacing:.05em}
+nav{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);z-index:10}
+nav .btn{gap:0}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Inter Tight",sans-serif;font-weight:700;font-size:18px;letter-spacing:-.02em}
+.logo img{width:30px;height:30px;display:block}
+.links{display:flex;gap:28px;font-size:14px;font-weight:500}
+.links a:hover{color:var(--blue)}
+/* hero */
+.hero{padding:64px 0 48px}
+.hero .wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:start}
+h1{font-size:clamp(44px,6.6vw,80px);margin:18px 0 22px}
+.lead{font-size:18px;color:var(--muted);max-width:560px}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.showcase{display:block;width:100%;border:0;padding:0;background:var(--soft);border-radius:4px;aspect-ratio:1440/1024;overflow:hidden;cursor:zoom-in}
+.showcase img,.card .img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.showcase:hover img,.card:hover .img img{transform:scale(1.03)}
+.showcase-meta{display:flex;justify-content:space-between;align-items:flex-end;margin-top:14px;font-size:13px;color:var(--muted)}
+.showcase-meta b{color:var(--ink);font-weight:600}
+.showcase-meta a{color:var(--ink);font-weight:600;border-bottom:1px solid var(--ink)}
+.facts{display:flex;gap:34px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-top:56px}
+.facts b{color:var(--ink);font-weight:600}
+/* sectors strip */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
+.strip div div{padding:22px 10px;text-align:center;font-family:"Inter Tight",sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;border-left:1px solid var(--line)}
+.strip div div:last-child{border-right:1px solid var(--line)}
+/* sections */
+section{padding:96px 0}
+.center{text-align:center}
+h2{font-size:clamp(36px,4.6vw,56px);margin:14px 0 16px}
+.sub{color:var(--muted);font-size:17px;max-width:560px}
+.center .sub{margin:0 auto}
+/* accordion */
+.acc{margin-top:56px;border-top:1px solid var(--line)}
+.acc details{border-bottom:1px solid var(--line)}
+.acc summary{list-style:none;display:grid;grid-template-columns:80px 1fr 32px;align-items:center;padding:24px 0;cursor:pointer}
+.acc summary::-webkit-details-marker{display:none}
+.acc .n,.acc h3{font-family:"Inter Tight",sans-serif;font-size:clamp(24px,3vw,34px);font-weight:600;letter-spacing:-.03em}
+.acc .pm{width:24px;height:24px;position:relative;justify-self:end}
+.acc .pm::before,.acc .pm::after{content:"";position:absolute;left:0;right:0;top:11px;height:2px;background:var(--blue);transition:transform .2s}
+.acc .pm::after{transform:rotate(90deg)}
+.acc details[open] .pm::after{transform:rotate(0)}
+.acc .body{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:0 0 30px 80px}
+.acc .body p{font-weight:500;font-size:16px}
+.acc .body ul{list-style:disc;padding-left:18px;color:var(--muted);font-size:15px;display:grid;gap:6px}
+/* work */
+.work{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:48px}
+.card{display:block;text-align:left;border:0;background:none;padding:0;cursor:zoom-in;font:inherit;color:inherit}
+.card .img{display:block;aspect-ratio:1440/1024;background:var(--soft);border-radius:4px;overflow:hidden}
+.card .t{display:block;font-family:"Inter Tight",sans-serif;font-weight:600;font-size:18px;letter-spacing:-.02em;margin-top:12px}
+.card .d{display:block;color:var(--muted);font-size:14px}
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(6,8,10,.97);backdrop-filter:blur(6px);z-index:50;display:none;flex-direction:column;align-items:center;justify-content:center;padding:56px 16px 24px}
+.lb.on{display:flex}
+.lb img{max-width:min(1200px,100%);max-height:calc(100vh - 150px);object-fit:contain;border-radius:4px;display:block;user-select:none}
+.lb .cap{color:#f5f5f5;margin-top:16px;font-size:15px;text-align:center}
+.lb .cap b{font-family:"Inter Tight",sans-serif;font-weight:600}
+.lb .cap span{color:#8a9199}
+.lb button{position:absolute;background:rgba(255,255,255,.1);border:0;color:#fff;width:44px;height:44px;border-radius:50%;font-size:22px;cursor:pointer;display:grid;place-items:center}
+.lb button:hover{background:rgba(255,255,255,.2)}
+.lb .x{top:12px;right:12px}
+.lb .pv{left:16px;top:50%;transform:translateY(-50%)}
+.lb .nx{right:16px;top:50%;transform:translateY(-50%)}
+.lb .count{position:absolute;top:22px;left:20px;color:#8a9199;font-size:13px}
+/* contact */
+.contact{background:var(--dark);color:#f5f5f5;padding:96px 0 40px}
+.contact h2{color:#f5f5f5;font-size:clamp(40px,6vw,72px)}
+.contact .sub{color:#a3a9b0}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:48px}
+.cbox{border:1px solid #2a2d31;border-radius:4px;padding:28px;display:block;transition:border-color .15s,background .15s}
+.cbox:hover{border-color:#4a4f55;background:#17181a}
+.cbox .eyebrow{color:#8a9199}
+.cbox .big{font-family:"Inter Tight",sans-serif;font-size:clamp(22px,2.6vw,30px);font-weight:600;letter-spacing:-.02em;margin-top:10px;display:flex;align-items:center;gap:12px;word-break:break-word}
+.cbox .big svg{width:26px;height:26px;flex:none}
+.cbox.wa .big svg{color:var(--wa)}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid #2a2d31;margin-top:72px;padding-top:22px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#7d848b}
+@media (max-width:900px){
+ .links{display:none}
+ .hero{padding:40px 0 32px}
+ .hero .wrap{grid-template-columns:1fr;gap:36px}
+ .lead{font-size:16px}
+ .facts{margin-top:36px;gap:18px 26px}
+ .strip .wrap{grid-template-columns:repeat(2,1fr);padding:0}
+ .strip div div{border-left:0;border-bottom:1px solid var(--line);font-size:15px}
+ .strip div div:nth-child(odd){border-right:1px solid var(--line)}
+ .strip div div:last-child{grid-column:1/-1;border-right:0;border-bottom:0}
+ section{padding:64px 0}
+ .acc summary{grid-template-columns:48px 1fr 28px;padding:20px 0}
+ .acc .body{grid-template-columns:1fr;padding:0 0 24px 48px}
+ .work{grid-template-columns:1fr 1fr;gap:16px}
+ .card .t{font-size:15px}
+ .lb .pv,.lb .nx{top:auto;bottom:18px;transform:none}
+ .lb .pv{left:calc(50% - 56px)}
+ .lb .nx{right:calc(50% - 56px)}
+ .lb{padding-bottom:80px}
+ .cgrid{grid-template-columns:1fr}
+ .contact{padding:64px 0 32px}
+ .ctas .btn{flex:1;justify-content:center}
+ nav .btn{padding:9px 12px;font-size:13px}
+ nav .btn .long{display:none}
+ .cbox .big{font-size:19px}
+}
+</style>
+</head>
+<body>
+<div class="top"><b>NUEVO</b>Su web lista en 48 horas, con muestra gratis antes de pagar</div>
+<nav><div class="wrap">
+ <a class="logo" href="#"><img src="../assets/logo-mark.svg" width="30" height="30" alt="">José Martínez</a>
+ <div class="links"><a href="#como">Cómo trabajo</a><a href="#trabajos">Trabajos</a><a href="#contacto">Contacto</a></div>
+ <a class="btn blue js-wa" href="#"><span class="long">Escribir por&nbsp;</span>WhatsApp</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+ <div>
+  <p class="eyebrow">Webs para negocios hispanos en EE. UU.</p>
+  <h1>Una web que convierte visitas en clientes</h1>
+  <p class="lead">Diseño la web de su negocio en 48 horas: adaptada al celular, con sus servicios, fotos, botón de WhatsApp y mapa. Antes de pagar nada, le envío una muestra gratis para que vea cómo quedaría.</p>
+  <div class="ctas">
+   <a class="btn blue js-wa" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Escribir por WhatsApp</a>
+   <a class="btn grey js-mail" href="#">Enviar un correo</a>
+  </div>
+ </div>
+ <div>
+  <button class="showcase js-open" data-i="0" aria-label="Ver trabajo: Villa de lujo"><img src="trabajos/villa.webp" width="1440" height="1024" alt="Web para Villa de lujo"></button>
+  <div class="showcase-meta"><span><span class="eyebrow">Último trabajo</span>&nbsp; <b>Villa de lujo</b></span><a href="#" class="js-open" data-i="0">Ver trabajos →</a></div>
+ </div>
+</div>
+<div class="wrap"><div class="facts"><span><b>48 horas</b> de entrega</span><span><b>Muestra gratis</b> antes de pagar</span><span><b>Precio cerrado</b>, sin sorpresas</span></div></div>
+</header>
+
+<div class="strip"><div class="wrap"><div>Contratistas</div><div>Income tax</div><div>Limpieza</div><div>Eventos</div><div>Paisajismo</div></div></div>
+
+<section id="como"><div class="wrap">
+ <div class="center">
+  <p class="eyebrow">Cómo trabajo</p>
+  <h2>Rápido, claro<br>y sin complicarle la vida</h2>
+  <p class="sub">Usted se dedica a su negocio. Yo me encargo de que lo encuentren en internet y de que le escriban.</p>
+ </div>
+ <div class="acc">
+  <details open><summary><span class="n">01</span><h3>Muestra gratis</h3><span class="pm"></span></summary>
+   <div class="body"><p>Antes de hablar de dinero, le preparo una muestra de cómo quedaría su web con sus servicios y su marca. Si no le convence, no paga nada.</p>
+   <ul><li>Con su logo y sus colores</li><li>Con sus servicios reales</li><li>Sin compromiso</li></ul></div></details>
+  <details><summary><span class="n">02</span><h3>Su web en 48 horas</h3><span class="pm"></span></summary>
+   <div class="body"><p>Cuando me da el visto bueno, en 48 horas su web está publicada y lista para recibir clientes.</p>
+   <ul><li>Usted me pasa fotos y datos por WhatsApp o correo</li><li>Yo me encargo del resto</li></ul></div></details>
+  <details><summary><span class="n">03</span><h3>Qué incluye</h3><span class="pm"></span></summary>
+   <div class="body"><p>Todo lo que un cliente necesita para conocerle y contactarle en un minuto.</p>
+   <ul><li>Diseño adaptado al celular</li><li>Sus servicios y fotos</li><li>Botón de WhatsApp</li><li>Mapa y horario</li><li>Formulario de contacto</li></ul></div></details>
+  <details><summary><span class="n">04</span><h3>Cambios y ajustes</h3><span class="pm"></span></summary>
+   <div class="body"><p>Revisamos juntos la web antes de publicarla y la ajusto hasta que quede como usted quiere.</p>
+   <ul><li>Cambios de textos y fotos</li><li>Ajustes de colores y orden</li></ul></div></details>
+  <details><summary><span class="n">05</span><h3>Pago sencillo</h3><span class="pm"></span></summary>
+   <div class="body"><p>Precio cerrado desde el principio. La mitad al empezar y la otra mitad al entregar.</p>
+   <ul><li>Pago seguro en dólares</li><li>Sin cuotas escondidas</li></ul></div></details>
+ </div>
+</div></section>
+
+<section id="trabajos" style="padding-top:0"><div class="wrap">
+ <p class="eyebrow">Trabajos</p>
+ <h2>Algunos trabajos</h2>
+ <div class="work">
+  <button class="card js-open" data-i="0"><span class="img"><img src="trabajos/villa.webp" width="1440" height="1024" alt="Web para Villa de lujo" loading="lazy"></span><span class="t">Villa de lujo</span><span class="d">Alquiler vacacional</span></button>
+  <button class="card js-open" data-i="1"><span class="img"><img src="trabajos/reza.webp" width="1440" height="1024" alt="Web para Reza" loading="lazy"></span><span class="t">Reza</span><span class="d">Reservas para restaurantes</span></button>
+  <button class="card js-open" data-i="2"><span class="img"><img src="trabajos/flame.webp" width="1440" height="1024" alt="Web para Flame" loading="lazy"></span><span class="t">Flame</span><span class="d">Captación de clientes</span></button>
+  <button class="card js-open" data-i="3"><span class="img"><img src="trabajos/estratega.webp" width="1440" height="1024" alt="Web para Estratega y consultor" loading="lazy"></span><span class="t">Estratega y consultor</span><span class="d">Marca personal</span></button>
+  <button class="card js-open" data-i="4"><span class="img"><img src="trabajos/meteor.webp" width="1440" height="1024" alt="Web para MeteorDesign" loading="lazy"></span><span class="t">MeteorDesign</span><span class="d">Agencia creativa</span></button>
+  <button class="card js-open" data-i="5"><span class="img"><img src="trabajos/creamos.webp" width="1440" height="1024" alt="Web para Creamos páginas" loading="lazy"></span><span class="t">Creamos páginas</span><span class="d">Agencia web</span></button>
+  <button class="card js-open" data-i="6"><span class="img"><img src="trabajos/procrastinacion.webp" width="1440" height="1024" alt="Web para Rompe la procrastinación" loading="lazy"></span><span class="t">Rompe la procrastinación</span><span class="d">Curso online</span></button>
+  <button class="card js-open" data-i="7"><span class="img"><img src="trabajos/vende.webp" width="1440" height="1024" alt="Web para Vende sin complicarte" loading="lazy"></span><span class="t">Vende sin complicarte</span><span class="d">Formación online</span></button>
+ </div>
+</div></section>
+
+<section class="contact" id="contacto"><div class="wrap">
+ <p class="eyebrow" style="color:#8a9199">Hablemos</p>
+ <h2>¿Le preparo su muestra gratis?</h2>
+ <p class="sub">Escríbame por donde le sea más cómodo y le respondo en el día.</p>
+ <div class="cgrid">
+  <a class="cbox wa js-wa" href="#"><p class="eyebrow">Escríbame por WhatsApp</p><p class="big"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span id="wa-label">Abrir WhatsApp</span></p></a>
+  <a class="cbox js-mail" href="#"><p class="eyebrow">Envíeme un correo</p><p class="big"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span id="mail-label"></span></p></a>
+ </div>
+ <div class="foot"><span>© 2026 José Martínez · Diseño web</span><span>Respuesta en el día · Atención en español</span></div>
+</div></section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Trabajos"><span class="count" id="lb-n"></span><button class="x" id="lb-x" aria-label="Cerrar">×</button><button class="pv" id="lb-p" aria-label="Anterior">‹</button><img id="lb-img" alt=""><p class="cap" id="lb-c"></p><button class="nx" id="lb-nx" aria-label="Siguiente">›</button></div>
+
+<script>
+// Cambia aquí los datos de contacto
+const WHATSAPP = "34603167170";
+const EMAIL = "josemartinez31k@gmail.com";
+const WA_TEXT = "Hola, vi su página y me interesa la muestra gratis de mi web.";
+document.querySelectorAll('.js-wa').forEach(a=>{a.href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(WA_TEXT)}`;a.target="_blank";a.rel="noopener"});
+document.querySelectorAll('.js-mail').forEach(a=>{a.href=`mailto:${EMAIL}?subject=${encodeURIComponent("Muestra gratis de mi web")}`});
+document.getElementById('mail-label').textContent=EMAIL;
+const WORKS = [["villa", "Villa de lujo", "Alquiler vacacional"], ["reza", "Reza", "Reservas para restaurantes"], ["flame", "Flame", "Captación de clientes"], ["estratega", "Estratega y consultor", "Marca personal"], ["meteor", "MeteorDesign", "Agencia creativa"], ["creamos", "Creamos páginas", "Agencia web"], ["procrastinacion", "Rompe la procrastinación", "Curso online"], ["vende", "Vende sin complicarte", "Formación online"]];
+const lb=document.getElementById('lb'),li=document.getElementById('lb-img'),lc=document.getElementById('lb-c'),ln=document.getElementById('lb-n');let cur=0;
+function show(i){cur=(i+WORKS.length)%WORKS.length;const w=WORKS[cur];li.src=`trabajos/${w[0]}.webp`;li.alt=`Web para ${w[1]}`;lc.innerHTML=`<b>${w[1]}</b> <span>· ${w[2]}</span>`;ln.textContent=`${cur+1} / ${WORKS.length}`;}
+function open(i){show(i);lb.classList.add('on');document.body.style.overflow='hidden';}
+function close(){lb.classList.remove('on');document.body.style.overflow='';}
+document.querySelectorAll('.js-open').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();open(+el.dataset.i||0);}));
+document.getElementById('lb-x').onclick=close;document.getElementById('lb-p').onclick=()=>show(cur-1);document.getElementById('lb-nx').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)close();});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+let sx=null;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(cur+(dx<0?1:-1));sx=null;});
+</script>
+</body>
+</html>
