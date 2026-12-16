@@ -1,0 +1,82 @@
+A Coruña
+Albacete
+Alcalá de Henares
+Algeciras
+Alicante
+Almería
+Badajoz
+Barcelona
+Benidorm
+Bilbao
+Burgos
+Cartagena
+Castellón
+Castellón de la Plana
+Ciudad Real
+Cuenca
+Cáceres
+Cádiz
+Córdoba
+Dos Hermanas
+Elche
+Ferrol
+Gandía
+Getafe
+Gijón
+Girona
+Granada
+Guadalajara
+Huelva
+Huesca
+Jaén
+Jerez de la Frontera
+Las Palmas
+León
+Linares
+Lleida
+Logroño
+Lorca
+Lugo
+Madrid
+Manresa
+Marbella
+Mataró
+Motril
+Murcia
+Málaga
+Mérida
+Móstoles
+Orihuela
+Ourense
+Oviedo
+Palencia
+Palma
+Palma de Mallorca
+Pamplona
+Plasencia
+Ponferrada
+Pontevedra
+Reus
+Ronda
+Sabadell
+Salamanca
+Santander
+Santiago de Compostela
+Segovia
+Sevilla
+Soria
+Talavera de la Reina
+Tarragona
+Terrassa
+Teruel
+Toledo
+Torrelavega
+Torrevieja
+Valencia
+Valladolid
+Vigo
+Vitoria
+Zamora
+Zaragoza
+Ávila
+Úbeda
