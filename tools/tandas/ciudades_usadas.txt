@@ -1,21 +1,28 @@
 A Coruña
 Albacete
 Alcalá de Henares
+Alcobendas
+Alcorcón
 Alcoy
 Algeciras
+Alhaurín de la Torre
 Alicante
 Almería
 Antequera
 Aranjuez
 Badajoz
+Badalona
 Barcelona
 Benidorm
 Bilbao
+Boadilla del Monte
 Burgos
 Calahorra
 Cartagena
+Castelldefels
 Castellón
 Castellón de la Plana
+Chiclana de la Frontera
 Ciudad Real
 Cuenca
 Cáceres
@@ -23,10 +30,12 @@ Cádiz
 Córdoba
 Don Benito
 Dos Hermanas
+El Puerto de Santa María
 Elche
 Elda
 Estepona
 Ferrol
+Fuengirola
 Gandía
 Getafe
 Gijón
@@ -39,6 +48,8 @@ Huesca
 Jaén
 Jerez de la Frontera
 Las Palmas
+Las Rozas
+Leganés
 León
 Linares
 Lleida
@@ -47,10 +58,12 @@ Lorca
 Lucena
 Lugo
 Madrid
+Majadahonda
 Manresa
 Marbella
 Mataró
 Miranda de Ebro
+Molina de Segura
 Motril
 Murcia
 Málaga
@@ -63,15 +76,21 @@ Palencia
 Palma
 Palma de Mallorca
 Pamplona
+Paterna
 Plasencia
 Ponferrada
 Pontevedra
+Pozuelo de Alarcón
 Puertollano
 Reus
+Rivas-Vaciamadrid
 Ronda
 Sabadell
 Sagunto
 Salamanca
+San Sebastián
+Sant Cugat del Vallès
+Santa Cruz de Tenerife
 Santander
 Santiago de Compostela
 Segovia
@@ -83,6 +102,8 @@ Terrassa
 Teruel
 Toledo
 Torrelavega
+Torremolinos
+Torrent
 Torrevieja
 Tudela
 Utrera
