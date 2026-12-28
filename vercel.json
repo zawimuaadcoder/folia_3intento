@@ -1,0 +1,5 @@
+{
+  "installCommand": "echo skip",
+  "buildCommand": "sh scripts/build-public.sh",
+  "outputDirectory": "public"
+}

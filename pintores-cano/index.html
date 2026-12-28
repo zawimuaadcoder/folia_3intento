@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pintores Cano · Pintores en Gijón</title>
+<meta name="description" content="Pintores en Gijón. Pintura de pisos, casas, locales y comunidades. 5,0 en Google. Pide presupuesto por WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1a1712;--dark:#24201a;--text:#5c564c;--soft:#9a9284;--acc:#c2410c;--acc2:#fdba74;--tint:#fbeee4;
+--cream:#faf6f1;--line:#ece4da;--wa:#1faa59;--r:22px;--head:Outfit,system-ui,sans-serif;--body:Manrope,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 16px/1.65 var(--body);color:var(--text);background:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.ic{fill:none;stroke:currentColor;stroke-width:1.5}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);color:var(--ink);font-weight:600;letter-spacing:-.04em;line-height:1.04}
+h2{font-size:clamp(34px,4.6vw,56px)}
+h2 em,h1 em{font-style:normal;color:var(--acc)}
+.dark h2 em,.hero h1 em,.ct h2 em{color:var(--acc2)}
+.btn{display:inline-flex;align-items:center;gap:12px;font:600 16px/1 var(--head);letter-spacing:-.01em;border-radius:12px;padding:17px 20px 17px 24px;transition:transform .2s}
+.btn i{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.22);font-style:normal}
+.btn i svg{width:12px;height:12px;stroke:currentColor;stroke-width:2.4;fill:none}
+.btn:hover{transform:translateY(-2px)}
+.b-pri{background:var(--acc);color:#fff;box-shadow:0 14px 30px -14px var(--acc)}
+.b-wa{background:var(--wa);color:#fff;box-shadow:0 14px 30px -12px rgba(31,170,89,.7)}
+.b-out{border:1.5px solid var(--acc);color:var(--acc);background:#fff}
+.b-out i{background:var(--acc);color:#fff}
+.b-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.wa-ic{width:20px;height:20px;fill:currentColor}
+.hero-wrap{padding:20px 20px 0}
+.hero{position:relative;border-radius:28px;overflow:hidden;background:var(--dark);color:#fff;padding:0 0 300px;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;background:url(/pintores-cano/img/salon.jpg) center/cover;z-index:-2;transform:scale(1.04)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,23,18,.86) 0%,rgba(26,23,18,.55) 55%,rgba(26,23,18,.86) 100%);z-index:-1}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:26px 36px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mk{width:40px;height:40px;border-radius:11px;background:var(--acc);display:grid;place-items:center;color:#fff;flex:none}
+.logo .mk svg{width:24px;height:24px}
+.logo strong{font:700 21px/1 var(--head);letter-spacing:.01em;color:#fff}
+.logo small{display:block;font:600 9.5px/1 var(--body);letter-spacing:.16em;color:var(--acc2);margin-top:6px}
+.links{display:flex;gap:30px;font:500 15px var(--head);color:rgba(255,255,255,.82)}
+.links a:hover{color:#fff}
+.nav .btn{padding:12px 18px;font-size:14.5px;border-radius:10px}
+.hero-t{text-align:center;padding:64px 24px 0;max-width:980px;margin:0 auto}
+.tag{display:inline-flex;align-items:center;gap:8px;font:600 13px var(--head);letter-spacing:.02em;color:#fff;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);padding:8px 14px;border-radius:99px;margin-bottom:26px}
+.tag:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc2);box-shadow:0 0 0 4px rgba(255,255,255,.15)}
+.hero h1{color:#fff;font-size:clamp(42px,6.6vw,88px)}
+.hero p{color:rgba(255,255,255,.8);font-size:19px;max-width:600px;margin:24px auto 0}
+.inset{position:relative;max-width:900px;margin:-260px auto 0;padding:0 24px;z-index:2}
+.inset .fr{border-radius:26px;overflow:hidden;border:6px solid #fff;box-shadow:0 40px 80px -40px rgba(0,0,0,.6);aspect-ratio:16/8.6}
+.inset img{width:100%;height:100%;object-fit:cover}
+.chip{position:absolute;background:#fff;border-radius:16px;box-shadow:0 20px 40px -18px rgba(0,0,0,.45);padding:14px 18px;display:flex;align-items:center;gap:12px;font:600 14px/1.25 var(--head);color:var(--ink);letter-spacing:-.01em}
+.chip .n{font:700 30px/1 var(--head);color:var(--acc);letter-spacing:-.04em}
+.chip.l{left:-6px;bottom:44px}.chip.r{right:-6px;top:40px}
+.chip .dot{width:38px;height:38px;border-radius:12px;background:var(--tint);display:grid;place-items:center;color:var(--acc)}
+.chip .dot svg{width:21px;height:21px}
+.hero-cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:40px auto 0}
+section{padding:120px 0}
+.eyebrow{display:block;font:600 13px var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+.c{text-align:center;margin-left:auto;margin-right:auto;max-width:780px}
+.quad{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:1040px;margin:0 auto}
+.q{border-radius:var(--r);padding:34px 32px 30px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.q.l{background:var(--cream)}.q.l .ic{color:var(--acc)}
+.q.d{background:var(--dark);color:#d6cdc0}.q.d h3{color:#fff}.q.d .ic{color:var(--acc2)}
+.q .ic{width:32px;height:32px}
+.q h3{font-size:27px;margin-bottom:10px}
+.q p{font-size:15.5px;max-width:40ch}
+.stmt{position:relative;padding:40px 0 20px}
+.stmt .side{position:absolute;top:30px;width:200px;aspect-ratio:3/3.6;border-radius:22px;overflow:hidden}
+.stmt .side img{width:100%;height:100%;object-fit:cover}
+.stmt .s1{left:-40px}.stmt .s2{right:-40px;top:120px}
+.stmt h2{max-width:780px;margin:0 auto;text-align:center}
+.stmt p{max-width:600px;margin:26px auto 0;text-align:center;font-size:18px}
+.stmt p b{color:var(--ink);font-weight:600}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;padding:60px 0}
+.row .ph{position:relative}
+.row .ph .im{border-radius:26px;overflow:hidden;aspect-ratio:4/3.5}
+.row .ph img{width:100%;height:100%;object-fit:cover}
+.row .cap{font-size:12.5px;color:var(--soft);margin-top:12px}
+.row h2{font-size:clamp(34px,4vw,50px);margin-bottom:22px}
+.row p{font-size:17px;margin-bottom:28px;max-width:46ch}
+.row.rev .ph{order:2}
+.pill{position:absolute;background:#fff;border-radius:18px;box-shadow:0 24px 48px -20px rgba(0,0,0,.45);padding:16px 18px;font:600 15px/1.3 var(--head);color:var(--ink);display:flex;gap:12px;align-items:center;letter-spacing:-.01em;max-width:260px}
+.pill small{display:block;font:500 13px var(--body);color:var(--soft);letter-spacing:0}
+.pill .dot{flex:none;width:42px;height:42px;border-radius:12px;background:var(--dark);display:grid;place-items:center;color:var(--acc2)}
+.pill .dot svg{width:22px;height:22px}
+.p-bl{left:-34px;bottom:34px}.p-tr{right:-30px;top:34px}
+.list{list-style:none;display:grid;gap:12px;margin:-6px 0 32px}
+.list li{display:flex;gap:12px;color:var(--ink);font-weight:500}
+.list li svg{flex:none;width:22px;height:22px;color:var(--acc);margin-top:2px}
+.sv{background:var(--cream)}
+.svg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:56px}
+.sc{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/4.2;isolation:isolate;color:#fff}
+.sc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s}
+.sc:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 38%,rgba(26,23,18,.86));z-index:-1}
+.sc:hover img{transform:scale(1.06)}
+.sc .t{position:absolute;left:22px;right:22px;bottom:22px}
+.sc .t svg{width:30px;height:30px;color:var(--acc2);margin-bottom:12px}
+.sc h3{color:#fff;font-size:23px;letter-spacing:-.03em;margin-bottom:6px}
+.sc p{font-size:14px;line-height:1.45;color:rgba(255,255,255,.82)}
+.ic-card{background:#fff;border-radius:22px;padding:32px 28px 30px;border:1px solid var(--line)}
+.ic-card .bx{width:56px;height:56px;border-radius:16px;background:var(--tint);color:var(--acc);display:grid;place-items:center;margin-bottom:34px}
+.ic-card .bx svg{width:28px;height:28px}
+.ic-card h3{font-size:24px;margin-bottom:10px}
+.ic-card p{font-size:15px}
+.ic-card.dk2{background:var(--dark);border-color:var(--dark);color:#d6cdc0}.ic-card.dk2 h3{color:#fff}.ic-card.dk2 .bx{background:rgba(255,255,255,.08);color:var(--acc2)}
+.also{margin-top:30px;text-align:center;font-size:15px}
+.also b{color:var(--ink);font-weight:600}
+.why3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.wc{border:1.5px solid var(--acc);border-radius:24px;padding:34px 30px 32px}
+.wc svg{width:34px;height:34px;color:var(--acc);margin-bottom:28px}
+.wc h3{font-size:27px;margin-bottom:14px}
+.wc p{font-size:15.5px}
+.band{padding:70px 0 110px}
+.dk{position:relative;background:var(--dark);border-radius:28px;display:grid;grid-template-columns:420px 1fr;gap:60px;padding:0 60px 0 0;align-items:center}
+.dk .ph{margin:-70px 0 -40px 60px;border-radius:24px;overflow:hidden;aspect-ratio:3/3.7;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.dk .ph img{width:100%;height:100%;object-fit:cover}
+.dk .tx{padding:70px 0}
+.dk h2{color:#fff;margin-bottom:22px}
+.dk p{color:#d6cdc0;font-size:17px;max-width:52ch}
+.stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:48px;margin-top:40px}
+.stats b{display:flex;align-items:center;gap:8px;font:600 44px/1 var(--head);letter-spacing:-.04em;color:var(--acc2);margin-bottom:8px}
+.stats b svg{width:30px;height:30px}
+.stats span{font-size:14.5px;color:#d6cdc0;line-height:1.35;display:block}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.st{background:var(--cream);border-radius:24px;padding:30px}
+.st .k{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--dark);color:var(--acc2);margin-bottom:46px}
+.st .k svg{width:24px;height:24px}
+.st h3{font-size:25px;margin-bottom:10px}
+.st p{font-size:15.5px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px;margin-top:56px}
+.gal div{border-radius:18px;overflow:hidden}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.gal div:hover img{transform:scale(1.05)}
+.gal .t2{grid-row:span 2}.gal .w2{grid-column:span 2}
+.note{margin-top:16px;text-align:center;font-size:13.5px;color:var(--soft)}
+.faq{max-width:840px;margin:56px auto 0}
+details{border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin-bottom:12px;background:#fff}
+details[open]{background:var(--cream);border-color:transparent}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;font:600 19px/1.3 var(--head);letter-spacing:-.02em;color:var(--ink)}
+summary::-webkit-details-marker{display:none}
+summary i{flex:none;width:32px;height:32px;border-radius:50%;background:var(--dark);display:grid;place-items:center;transition:transform .25s}
+summary i svg{width:12px;height:12px;stroke:#fff;stroke-width:2.6;fill:none}
+details[open] summary i{transform:rotate(45deg);background:var(--acc)}
+details p{margin-top:12px;font-size:16px;max-width:66ch}
+.cta{padding:40px 0 120px}
+.ct{position:relative;border-radius:28px;overflow:hidden;color:#fff;text-align:center;padding:110px 24px;isolation:isolate}
+.ct:before{content:"";position:absolute;inset:0;background:url(/pintores-cano/img/rustico.jpg) center/cover;z-index:-2}
+.ct:after{content:"";position:absolute;inset:0;background:rgba(26,23,18,.86);z-index:-1}
+.ct h2{color:#fff;max-width:760px;margin:0 auto}
+.ct p{color:rgba(255,255,255,.8);font-size:18px;max-width:520px;margin:22px auto 36px}
+.ct .bt{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{background:var(--cream);padding:80px 0 34px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px;padding-bottom:50px;border-bottom:1px solid var(--line)}
+footer .logo strong{color:var(--ink)}footer .logo small{color:var(--acc)}
+footer h4{font:600 15px var(--head);color:var(--ink);margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:10px;font-size:15px}
+footer li{display:flex;gap:10px;align-items:flex-start}
+footer li svg{flex:none;width:19px;height:19px;color:var(--acc);margin-top:3px}
+footer a:hover{color:var(--acc)}
+.fsub{margin-top:18px;font:600 20px/1.3 var(--head);color:var(--ink);letter-spacing:-.03em;max-width:18ch}
+.fb{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:26px;font-size:13.5px;color:var(--soft)}
+.map{border-radius:18px;overflow:hidden;height:180px;margin-top:14px}
+.map iframe{width:100%;height:100%;border:0}
+.float{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(31,170,89,.6)}
+.float svg{width:30px;height:30px;fill:#fff}
+@media(max-width:1040px){
+  .links{display:none}
+  .svg{grid-template-columns:repeat(2,1fr)}
+  .stmt .side{display:none}
+  .dk{grid-template-columns:1fr;padding:0 32px 40px}
+  .dk .ph{margin:-60px 0 0;max-width:420px}
+  .dk .tx{padding:10px 0 0}
+  .fg{grid-template-columns:1fr 1fr}
+}
+@media(max-width:820px){
+  section{padding:84px 0}
+  .hero-wrap{padding:10px 10px 0}
+  .hero{padding-bottom:180px;border-radius:22px}
+  .nav{padding:18px}
+  .nav .btn span{display:none}.nav .btn{padding:11px}
+  .logo strong{font-size:17px}.logo small{font-size:8px;letter-spacing:.12em}.logo .mk{width:36px;height:36px}
+  .hero-t{padding-top:36px}
+  .hero p{font-size:17px}
+  .inset{margin-top:-150px;padding:0 16px}
+  .inset .fr{aspect-ratio:4/3.2;border-width:4px}
+  .chip{padding:10px 12px;font-size:12.5px}.chip .n{font-size:24px}
+  .chip.l{left:4px;bottom:-24px}.chip.r{display:none}
+  .hero-cta{margin-top:52px;padding:0 16px}.hero-cta .btn{width:100%;justify-content:center}
+  .quad,.row,.why3,.steps{grid-template-columns:1fr}
+  .row{gap:36px;padding:40px 0}.row.rev .ph{order:0}
+  .pill{padding:12px 14px;font-size:14px}.pill .dot{width:36px;height:36px}
+  .p-bl{left:8px;bottom:-22px}.p-tr{right:8px;top:-20px}
+  .row .cap{margin-top:34px}
+  .q{min-height:0;gap:28px}
+  .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}.gal .w2,.gal .t2{grid-column:auto;grid-row:auto}.gal div:first-child{grid-column:span 2;grid-row:span 1}.gal div:last-child:nth-child(even){grid-column:span 2}
+  .stats{grid-template-columns:repeat(2,auto);gap:22px 34px}.stats b{font-size:34px}
+  .band{padding:70px 0 60px}
+  .ct{padding:80px 22px}
+}
+@media(max-width:520px){
+  .w{padding:0 18px}
+  .svg{grid-template-columns:1fr;gap:12px}.sc{aspect-ratio:4/3}
+  .tag{font-size:12px}
+  .fg{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2.1 12 .1 5.5.1.2 5.4.2 11.9c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.7c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.3z"/></symbol>
+<symbol id="ar" viewBox="0 0 12 12"><path d="M3 9L9 3M4 3h5v5"/></symbol>
+<symbol id="pl" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></symbol>
+</svg>
+<div class="hero-wrap"><div class="hero">
+  <div class="nav">
+    <a class="logo" href="#"><span class="mk"><svg class="ic" viewBox="0 0 24 24"><path d="M6 4.5C6 5.43462 6 5.90192 6.20096 6.25C6.33261 6.47803 6.52197 6.66739 6.75 6.79904C7.09808 7 7.56538 7 8.5 7H15.5C16.4346 7 16.9019 7 17.25 6.79904C17.478 6.66739 17.6674 6.47803 17.799 6.25C18 5.90192 18 5.43462 18 4.5M6 4.5C6 3.56538 6 3.09808 6.20096 2.75C6.33261 2.52197 6.52197 2.33261 6.75 2.20096C7.09808 2 7.56538 2 8.5 2H15.5C16.4346 2 16.9019 2 17.25 2.20096C17.478 2.33261 17.6674 2.52197 17.799 2.75C18 3.09808 18 3.56538 18 4.5M6 4.5H5.5M18 4.5H19.0449C19.9347 4.5 20.3795 4.5 20.7327 4.63903C21.249 4.84232 21.6577 5.25099 21.861 5.76733C22 6.12047 22 6.56535 22 7.4551C22 8.232 22 8.62044 21.8858 8.94369C21.719 9.41611 21.3809 9.8087 20.9384 10.0438C20.6357 10.2046 20.2516 10.2623 19.4833 10.3775L15.4066 10.989C13.7816 11.2328 12.969 11.3546 12.4845 11.9173C12.1033 12.3599 12.022 12.9628 12.0047 14H12M12 14C12.9428 14 13.4142 14 13.7071 14.2929C14 14.5858 14 15.0572 14 16V20C14 20.9428 14 21.4142 13.7071 21.7071C13.4142 22 12.9428 22 12 22C11.0572 22 10.5858 22 10.2929 21.7071C10 21.4142 10 20.9428 10 20V16C10 15.0572 10 14.5858 10.2929 14.2929C10.5858 14 11.0572 14 12 14Z" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/></svg></span><span><strong>PINTORES CANO</strong><small>PINTORES EN GIJÓN</small></span></a>
+    <nav class="links"><a href="#servicios">Servicios</a><a href="#empresa">Nosotros</a><a href="#trabajos">Trabajos</a><a href="#faq">Preguntas</a></nav>
+    <a class="btn b-wa" href="https://wa.me/34641830646?text=Hola%2C%20quiero%20pedir%20presupuesto" target="_blank" rel="noopener"><svg class="wa-ic"><use href="#wa"/></svg><span>Pedir presupuesto</span></a>
+  </div>
+  <div class="hero-t">
+    <span class="tag">Pintores en Gijón · 5,0 en Google</span>
+    <h1>Tu casa recién pintada,<br><em>sin líos ni manchas</em></h1>
+    <p>Pintamos pisos, casas, locales y comunidades en Gijón. Protegemos todo antes de empezar y te lo dejamos limpio y listo para vivir.</p>
+  </div>
+</div></div>
+<div class="inset">
+  <div class="fr"><img src="/pintores-cano/img/pintor.jpg" alt="Pintor de Pintores Cano pintando una pared"></div>
+  <div class="chip l"><span class="n">5,0</span>valoración<br>en Google</div>
+  <div class="chip r"><span class="dot"><svg class="ic" viewBox="0 0 24 24"><path d="M13.4629 21.6744C12.5343 22.1085 11.4657 22.1085 10.5371 21.6744C6.55332 19.8124 4 14.6055 4 10.1433C4 5.64588 7.58172 2 12 2C16.4183 2 20 5.64588 20 10.1433C20 14.6055 17.4467 19.8124 13.4629 21.6744Z"/><circle cx="12" cy="10" r="3"/></svg></span>Centro<br>de Gijón</div>
+</div>
+<div class="hero-cta">
+  <a class="btn b-out" href="#trabajos">Ver trabajos<i><svg><use href="#ar"/></svg></i></a>
+  <a class="btn b-wa" href="https://wa.me/34641830646?text=Hola%2C%20quiero%20pedir%20presupuesto" target="_blank" rel="noopener"><svg class="wa-ic"><use href="#wa"/></svg>Pedir presupuesto por WhatsApp</a>
+</div>
+
+<section style="padding-bottom:60px"><div class="w"><div class="quad"><div class="q l"><svg class="ic" viewBox="0 0 24 24"><path d="M6 4.5C6 5.43462 6 5.90192 6.20096 6.25C6.33261 6.47803 6.52197 6.66739 6.75 6.79904C7.09808 7 7.56538 7 8.5 7H15.5C16.4346 7 16.9019 7 17.25 6.79904C17.478 6.66739 17.6674 6.47803 17.799 6.25C18 5.90192 18 5.43462 18 4.5M6 4.5C6 3.56538 6 3.09808 6.20096 2.75C6.33261 2.52197 6.52197 2.33261 6.75 2.20096C7.09808 2 7.56538 2 8.5 2H15.5C16.4346 2 16.9019 2 17.25 2.20096C17.478 2.33261 17.6674 2.52197 17.799 2.75C18 3.09808 18 3.56538 18 4.5M6 4.5H5.5M18 4.5H19.0449C19.9347 4.5 20.3795 4.5 20.7327 4.63903C21.249 4.84232 21.6577 5.25099 21.861 5.76733C22 6.12047 22 6.56535 22 7.4551C22 8.232 22 8.62044 21.8858 8.94369C21.719 9.41611 21.3809 9.8087 20.9384 10.0438C20.6357 10.2046 20.2516 10.2623 19.4833 10.3775L15.4066 10.989C13.7816 11.2328 12.969 11.3546 12.4845 11.9173C12.1033 12.3599 12.022 12.9628 12.0047 14H12M12 14C12.9428 14 13.4142 14 13.7071 14.2929C14 14.5858 14 15.0572 14 16V20C14 20.9428 14 21.4142 13.7071 21.7071C13.4142 22 12.9428 22 12 22C11.0572 22 10.5858 22 10.2929 21.7071C10 21.4142 10 20.9428 10 20V16C10 15.0572 10 14.5858 10.2929 14.2929C10.5858 14 11.0572 14 12 14Z" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/></svg><div><h3>Interiores</h3><p>Paredes y techos de pisos y casas.</p></div></div><div class="q d"><svg class="ic" viewBox="0 0 24 24"><path d="M7.88403 3.86687L5.88403 5.10813C3.98695 6.28551 3.0384 6.87421 2.5192 7.82274C2 8.77128 2 9.91549 2 12.2039V13.725C2 17.6258 2 19.5763 3.17157 20.7881C4.34315 22 6.22876 22 10 22H14C17.7712 22 19.6569 22 20.8284 20.7881C22 19.5763 22 17.6258 22 13.725V12.2039C22 9.91549 22 8.77128 21.4808 7.82274C20.9616 6.87421 20.0131 6.28551 18.116 5.10812L16.116 3.86687C14.1106 2.62229 13.1079 2 12 2C10.8921 2 9.88939 2.62229 7.88403 3.86687Z"/><path stroke-linecap="round" d="M15 18H9"/></svg><div><h3>Exteriores</h3><p>Fachadas, terrazas y muros.</p></div></div><div class="q d"><svg class="ic" viewBox="0 0 24 24"><path d="M16.2127 10.8085L19.0212 9.68508C21.0071 8.89073 22 8.49355 22 8C22 7.50645 21.0071 7.10927 19.0212 6.31492L16.2127 5.19153C14.2268 4.39718 13.2339 4 12 4C10.7661 4 9.77318 4.39718 7.7873 5.19153L4.97883 6.31492C2.99294 7.10927 2 7.50645 2 8C2 8.49355 2.99294 8.89073 4.97883 9.68508L7.7873 10.8085C9.77318 11.6028 10.7661 12 12 12C13.2339 12 14.2268 11.6028 16.2127 10.8085Z" stroke="currentColor"/><path d="M5.76613 10L4.97883 10.3149C2.99294 11.1093 2 11.5065 2 12C2 12.4935 2.99294 12.8907 4.97883 13.6851L7.7873 14.8085C9.77318 15.6028 10.7661 16 12 16C13.2339 16 14.2268 15.6028 16.2127 14.8085L19.0212 13.6851C21.0071 12.8907 22 12.4935 22 12C22 11.5065 21.0071 11.1093 19.0212 10.3149L18.2339 10" stroke="currentColor"/><path d="M5.76613 14L4.97883 14.3149C2.99294 15.1093 2 15.5065 2 16C2 16.4935 2.99294 16.8907 4.97883 17.6851L7.7873 18.8085C9.77318 19.6028 10.7661 20 12 20C13.2339 20 14.2268 19.6028 16.2127 18.8085L19.0212 17.6851C21.0071 16.8907 22 16.4935 22 16C22 15.5065 21.0071 15.1093 19.0212 14.3149L18.2339 14" stroke="currentColor"/></svg><div><h3>Alisado de paredes</h3><p>Quitamos el gotelé y dejamos la pared lisa.</p></div></div><div class="q l"><svg class="ic" viewBox="0 0 24 24"><path d="M9.33794 9.81402L9.01977 9.88601C7.78993 10.1643 7.17501 10.3034 7.02871 10.7739C6.88241 11.2443 7.30162 11.7345 8.14005 12.715L8.35696 12.9686C8.59521 13.2472 8.71434 13.3865 8.76793 13.5589C8.82152 13.7312 8.80351 13.9171 8.76749 14.2888L8.7347 14.6272C8.60794 15.9353 8.54456 16.5894 8.92757 16.8801C9.31059 17.1709 9.88634 16.9058 11.0378 16.3756L11.3357 16.2384C11.663 16.0878 11.8266 16.0124 12 16.0124C12.1734 16.0124 12.337 16.0878 12.6643 16.2384L12.9622 16.3756C14.1137 16.9058 14.6894 17.1709 15.0724 16.8801C15.4554 16.5894 15.3921 15.9353 15.2653 14.6272L15.2325 14.2888C15.1965 13.9171 15.1785 13.7312 15.2321 13.5589C15.2857 13.3865 15.4048 13.2472 15.643 12.9686L15.86 12.715C16.6984 11.7345 17.1176 11.2443 16.9713 10.7739C16.825 10.3034 16.2101 10.1643 14.9802 9.88601L14.6621 9.81402C14.3126 9.73495 14.1378 9.69541 13.9975 9.5889C13.8572 9.48239 13.7672 9.32097 13.5873 8.99812L13.4234 8.70419C12.7901 7.56806 12.4734 7 12 7C11.5266 7 11.2099 7.56806 10.5766 8.70419L10.4127 8.99812C10.2328 9.32097 10.1428 9.48239 10.0025 9.5889C9.86217 9.69541 9.68743 9.73495 9.33794 9.81402Z" stroke-width="1.5" stroke="currentColor"/>
+<path d="M12 2V4" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M12 20V22" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M2 12L4 12" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M20 12L22 12" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M6 18L6.34305 17.657" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M17.6567 6.34326L18 6" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M18 18L17.657 17.657" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M6.34326 6.34326L6 6" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/></svg><div><h3>Locales</h3><p>Tiendas, oficinas y portales.</p></div></div></div></div></section>
+
+<section class="stmt" id="empresa"><div class="w" style="position:relative">
+  <div class="side s1"><img src="/pintores-cano/img/cocina.jpg" alt="" loading="lazy"></div><div class="side s2"><img src="/pintores-cano/img/terraza.jpg" alt="" loading="lazy"></div>
+  <h2>Pintores de <em>confianza</em> en Gijón</h2>
+  <p>Te damos el precio antes de empezar y cuidamos tu casa como si fuera la nuestra. <b>Muebles y suelos protegidos, trabajo limpio y todo recogido al terminar.</b></p>
+</div></section>
+
+<section style="padding-top:60px;padding-bottom:40px"><div class="w">
+  <div class="row">
+    <div class="ph"><div class="im"><img src="/pintores-cano/img/pintor.jpg" alt="Pintor pintando un salón" loading="lazy"></div>
+      <div class="pill p-bl"><span class="dot"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5L10.5 14.5L15.5 9.5"/></svg></span><span>Todo protegido<small>muebles y suelos tapados</small></span></div></div>
+    <div><span class="eyebrow">Interiores</span><h2>Paredes y techos <em>como nuevos</em></h2>
+      <p>Pintamos el piso entero o solo la habitación que necesites. Tapamos grietas, alisamos y damos el color que elijas.</p>
+      <ul class="list"><li><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5L10.5 14.5L15.5 9.5"/></svg>Pisos y casas completos</li><li><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5L10.5 14.5L15.5 9.5"/></svg>Quitar gotelé y alisar paredes</li><li><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5L10.5 14.5L15.5 9.5"/></svg>Reparación de grietas y humedades</li></ul>
+      <a class="btn b-pri" href="https://wa.me/34641830646?text=Hola%2C%20quiero%20presupuesto%20para%20pintar%20mi%20piso" target="_blank" rel="noopener">Pedir presupuesto<i><svg><use href="#ar"/></svg></i></a></div>
+  </div><div class="row rev">
+    <div class="ph"><div class="im"><img src="/pintores-cano/img/terraza.jpg" alt="Terraza pintada" loading="lazy"></div>
+      <div class="pill p-tr"><span class="dot"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path stroke-linecap="round" d="M12 2V3M12 21V22M22 12L21 12M3 12L2 12M19.0708 4.92969L18.678 5.32252M5.32178 18.6777L4.92894 19.0706M19.0708 19.0703L18.678 18.6775M5.32178 5.32227L4.92894 4.92943"/></svg></span><span>Pintura para exterior<small>que aguanta el clima de Gijón</small></span></div></div>
+    <div><span class="eyebrow">Exteriores y locales</span><h2>Fachadas y locales <em>con buena cara</em></h2>
+      <p>Fachadas, terrazas, portales y comunidades. También locales y oficinas, con horarios que no molesten a tu negocio.</p>
+      <ul class="list"><li><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5L10.5 14.5L15.5 9.5"/></svg>Fachadas y terrazas</li><li><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5L10.5 14.5L15.5 9.5"/></svg>Portales y comunidades de vecinos</li><li><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5L10.5 14.5L15.5 9.5"/></svg>Locales, tiendas y oficinas</li></ul>
+      <a class="btn b-out" href="https://wa.me/34641830646?text=Hola%2C%20quiero%20presupuesto%20para%20pintar%20una%20fachada%20o%20un%20local" target="_blank" rel="noopener">Pedir presupuesto<i><svg><use href="#ar"/></svg></i></a></div>
+  </div>
+</div></section>
+
+<section class="sv" id="servicios"><div class="w">
+  <span class="eyebrow" style="text-align:center">Servicios</span>
+  <h2 class="c" style="text-align:center">Lo que <em>hacemos</em></h2>
+  <div class="svg"><div class="ic-card"><span class="bx"><svg class="ic" viewBox="0 0 24 24"><path d="M6 4.5C6 5.43462 6 5.90192 6.20096 6.25C6.33261 6.47803 6.52197 6.66739 6.75 6.79904C7.09808 7 7.56538 7 8.5 7H15.5C16.4346 7 16.9019 7 17.25 6.79904C17.478 6.66739 17.6674 6.47803 17.799 6.25C18 5.90192 18 5.43462 18 4.5M6 4.5C6 3.56538 6 3.09808 6.20096 2.75C6.33261 2.52197 6.52197 2.33261 6.75 2.20096C7.09808 2 7.56538 2 8.5 2H15.5C16.4346 2 16.9019 2 17.25 2.20096C17.478 2.33261 17.6674 2.52197 17.799 2.75C18 3.09808 18 3.56538 18 4.5M6 4.5H5.5M18 4.5H19.0449C19.9347 4.5 20.3795 4.5 20.7327 4.63903C21.249 4.84232 21.6577 5.25099 21.861 5.76733C22 6.12047 22 6.56535 22 7.4551C22 8.232 22 8.62044 21.8858 8.94369C21.719 9.41611 21.3809 9.8087 20.9384 10.0438C20.6357 10.2046 20.2516 10.2623 19.4833 10.3775L15.4066 10.989C13.7816 11.2328 12.969 11.3546 12.4845 11.9173C12.1033 12.3599 12.022 12.9628 12.0047 14H12M12 14C12.9428 14 13.4142 14 13.7071 14.2929C14 14.5858 14 15.0572 14 16V20C14 20.9428 14 21.4142 13.7071 21.7071C13.4142 22 12.9428 22 12 22C11.0572 22 10.5858 22 10.2929 21.7071C10 21.4142 10 20.9428 10 20V16C10 15.0572 10 14.5858 10.2929 14.2929C10.5858 14 11.0572 14 12 14Z" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/></svg></span><h3>Pintura interior</h3><p>Paredes y techos de pisos y casas.</p></div><div class="ic-card dk2"><span class="bx"><svg class="ic" viewBox="0 0 24 24"><path d="M16.2127 10.8085L19.0212 9.68508C21.0071 8.89073 22 8.49355 22 8C22 7.50645 21.0071 7.10927 19.0212 6.31492L16.2127 5.19153C14.2268 4.39718 13.2339 4 12 4C10.7661 4 9.77318 4.39718 7.7873 5.19153L4.97883 6.31492C2.99294 7.10927 2 7.50645 2 8C2 8.49355 2.99294 8.89073 4.97883 9.68508L7.7873 10.8085C9.77318 11.6028 10.7661 12 12 12C13.2339 12 14.2268 11.6028 16.2127 10.8085Z" stroke="currentColor"/><path d="M5.76613 10L4.97883 10.3149C2.99294 11.1093 2 11.5065 2 12C2 12.4935 2.99294 12.8907 4.97883 13.6851L7.7873 14.8085C9.77318 15.6028 10.7661 16 12 16C13.2339 16 14.2268 15.6028 16.2127 14.8085L19.0212 13.6851C21.0071 12.8907 22 12.4935 22 12C22 11.5065 21.0071 11.1093 19.0212 10.3149L18.2339 10" stroke="currentColor"/><path d="M5.76613 14L4.97883 14.3149C2.99294 15.1093 2 15.5065 2 16C2 16.4935 2.99294 16.8907 4.97883 17.6851L7.7873 18.8085C9.77318 19.6028 10.7661 20 12 20C13.2339 20 14.2268 19.6028 16.2127 18.8085L19.0212 17.6851C21.0071 16.8907 22 16.4935 22 16C22 15.5065 21.0071 15.1093 19.0212 14.3149L18.2339 14" stroke="currentColor"/></svg></span><h3>Alisado</h3><p>Quitamos el gotelé y dejamos la pared lisa.</p></div><div class="ic-card"><span class="bx"><svg class="ic" viewBox="0 0 24 24"><path d="M10 17.8332C10 20.1344 8.20914 21.9999 6 21.9999C3.79086 21.9999 2 20.1344 2 17.8332C2 16.3934 3.56593 14.4716 4.73823 13.2347C5.43222 12.5025 6.56778 12.5025 7.26177 13.2347C8.43407 14.4716 10 16.3934 10 17.8332Z" stroke-width="1.5" stroke="currentColor"/>
+<path d="M22 17.8332C22 20.1344 20.2091 21.9999 18 21.9999C15.7909 21.9999 14 20.1344 14 17.8332C14 16.3934 15.5659 14.4716 16.7382 13.2347C17.4322 12.5025 18.5678 12.5025 19.2618 13.2347C20.4341 14.4716 22 16.3934 22 17.8332Z" stroke-width="1.5" stroke="currentColor"/>
+<path d="M16 7.83319C16 10.1344 14.2091 11.9999 12 11.9999C9.79086 11.9999 8 10.1344 8 7.83319C8 6.39337 9.56593 4.47165 10.7382 3.23473C11.4322 2.50249 12.5678 2.50249 13.2618 3.23473C14.4341 4.47165 16 6.39337 16 7.83319Z" stroke-width="1.5" stroke="currentColor"/></svg></span><h3>Humedades</h3><p>Tratamos manchas y grietas antes de pintar.</p></div><div class="ic-card dk2"><span class="bx"><svg class="ic" viewBox="0 0 24 24"><path d="M7.88403 3.86687L5.88403 5.10813C3.98695 6.28551 3.0384 6.87421 2.5192 7.82274C2 8.77128 2 9.91549 2 12.2039V13.725C2 17.6258 2 19.5763 3.17157 20.7881C4.34315 22 6.22876 22 10 22H14C17.7712 22 19.6569 22 20.8284 20.7881C22 19.5763 22 17.6258 22 13.725V12.2039C22 9.91549 22 8.77128 21.4808 7.82274C20.9616 6.87421 20.0131 6.28551 18.116 5.10812L16.116 3.86687C14.1106 2.62229 13.1079 2 12 2C10.8921 2 9.88939 2.62229 7.88403 3.86687Z"/><path stroke-linecap="round" d="M15 18H9"/></svg></span><h3>Fachadas</h3><p>Exteriores, terrazas y muros.</p></div><div class="ic-card"><span class="bx"><svg class="ic" viewBox="0 0 24 24"><path d="M9.33794 9.81402L9.01977 9.88601C7.78993 10.1643 7.17501 10.3034 7.02871 10.7739C6.88241 11.2443 7.30162 11.7345 8.14005 12.715L8.35696 12.9686C8.59521 13.2472 8.71434 13.3865 8.76793 13.5589C8.82152 13.7312 8.80351 13.9171 8.76749 14.2888L8.7347 14.6272C8.60794 15.9353 8.54456 16.5894 8.92757 16.8801C9.31059 17.1709 9.88634 16.9058 11.0378 16.3756L11.3357 16.2384C11.663 16.0878 11.8266 16.0124 12 16.0124C12.1734 16.0124 12.337 16.0878 12.6643 16.2384L12.9622 16.3756C14.1137 16.9058 14.6894 17.1709 15.0724 16.8801C15.4554 16.5894 15.3921 15.9353 15.2653 14.6272L15.2325 14.2888C15.1965 13.9171 15.1785 13.7312 15.2321 13.5589C15.2857 13.3865 15.4048 13.2472 15.643 12.9686L15.86 12.715C16.6984 11.7345 17.1176 11.2443 16.9713 10.7739C16.825 10.3034 16.2101 10.1643 14.9802 9.88601L14.6621 9.81402C14.3126 9.73495 14.1378 9.69541 13.9975 9.5889C13.8572 9.48239 13.7672 9.32097 13.5873 8.99812L13.4234 8.70419C12.7901 7.56806 12.4734 7 12 7C11.5266 7 11.2099 7.56806 10.5766 8.70419L10.4127 8.99812C10.2328 9.32097 10.1428 9.48239 10.0025 9.5889C9.86217 9.69541 9.68743 9.73495 9.33794 9.81402Z" stroke-width="1.5" stroke="currentColor"/>
+<path d="M12 2V4" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M12 20V22" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M2 12L4 12" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M20 12L22 12" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M6 18L6.34305 17.657" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M17.6567 6.34326L18 6" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M18 18L17.657 17.657" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M6.34326 6.34326L6 6" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/></svg></span><h3>Locales y comunidades</h3><p>Tiendas, oficinas y portales.</p></div><div class="ic-card"><span class="bx"><svg class="ic" viewBox="0 0 24 24"><path d="M7.24502 2H16.755C17.9139 2 18.4933 2 18.9606 2.16261C19.8468 2.47096 20.5425 3.18719 20.842 4.09946C21 4.58055 21 5.17705 21 6.37006V20.3742C21 21.2324 20.015 21.6878 19.3919 21.1176C19.0258 20.7826 18.4742 20.7826 18.1081 21.1176L17.625 21.5597C16.9834 22.1468 16.0166 22.1468 15.375 21.5597C14.7334 20.9726 13.7666 20.9726 13.125 21.5597C12.4834 22.1468 11.5166 22.1468 10.875 21.5597C10.2334 20.9726 9.26659 20.9726 8.625 21.5597C7.98341 22.1468 7.01659 22.1468 6.375 21.5597L5.8919 21.1176C5.52583 20.7826 4.97417 20.7826 4.6081 21.1176C3.985 21.6878 3 21.2324 3 20.3742V6.37006C3 5.17705 3 4.58055 3.15795 4.09946C3.45748 3.18719 4.15322 2.47096 5.03939 2.16261C5.50671 2 6.08614 2 7.24502 2Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M9.5 10.4L10.9286 12L14.5 8"/><path stroke-linecap="round" d="M7.5 15.5H16.5"/></svg></span><h3>Presupuesto cerrado</h3><p>Sabes el precio antes de empezar.</p></div></div>
+  <p class="also">Trabajamos en <b>Gijón y alrededores</b>, en pisos, casas, comunidades y locales.</p>
+</div></section>
+
+<section><div class="w">
+  <h2 class="c" style="text-align:center">¿Por qué <em>Pintores Cano</em>?</h2>
+  <div class="why3"><div class="wc"><svg class="ic" viewBox="0 0 24 24"><path d="M7.24502 2H16.755C17.9139 2 18.4933 2 18.9606 2.16261C19.8468 2.47096 20.5425 3.18719 20.842 4.09946C21 4.58055 21 5.17705 21 6.37006V20.3742C21 21.2324 20.015 21.6878 19.3919 21.1176C19.0258 20.7826 18.4742 20.7826 18.1081 21.1176L17.625 21.5597C16.9834 22.1468 16.0166 22.1468 15.375 21.5597C14.7334 20.9726 13.7666 20.9726 13.125 21.5597C12.4834 22.1468 11.5166 22.1468 10.875 21.5597C10.2334 20.9726 9.26659 20.9726 8.625 21.5597C7.98341 22.1468 7.01659 22.1468 6.375 21.5597L5.8919 21.1176C5.52583 20.7826 4.97417 20.7826 4.6081 21.1176C3.985 21.6878 3 21.2324 3 20.3742V6.37006C3 5.17705 3 4.58055 3.15795 4.09946C3.45748 3.18719 4.15322 2.47096 5.03939 2.16261C5.50671 2 6.08614 2 7.24502 2Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M9.5 10.4L10.9286 12L14.5 8"/><path stroke-linecap="round" d="M7.5 15.5H16.5"/></svg><h3>Precio claro</h3><p>Te decimos cuánto cuesta antes de empezar.</p></div><div class="wc"><svg class="ic" viewBox="0 0 24 24"><path d="M21 11.9914C21 11.4234 21 10.8996 21 10.4167C21 7.21907 21 5.62028 20.6225 5.08241C20.245 4.54454 18.7417 4.02996 15.7351 3.00079L15.1623 2.80472C13.595 2.26824 12.8114 2 12 2C11.1886 2 10.405 2.26824 8.83772 2.80472L8.26491 3.00079C5.25832 4.02996 3.75503 4.54454 3.37752 5.08241C3 5.62028 3 7.21907 3 10.4167C3 10.8996 3 11.4234 3 11.9914C3 17.6294 7.23896 20.3655 9.89856 21.5273C10.62 21.8424 10.9807 22 12 22C13.0193 22 13.38 21.8424 14.1014 21.5273C16.761 20.3655 21 17.6294 21 11.9914Z" stroke-width="1.5" stroke="currentColor"/>
+<path d="M9.5 12.4L10.9286 14L14.5 10" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg><h3>Todo protegido</h3><p>Tapamos muebles y suelos antes de pintar.</p></div><div class="wc"><svg class="ic" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M22.5303 2.53033C22.8232 2.23743 22.8232 1.76256 22.5303 1.46967C22.2374 1.17678 21.7626 1.17678 21.4697 1.46967L22 2L22.5303 2.53033ZM3.18962 12.6295L3.83038 12.2397L3.18962 12.6295ZM2.44853 11.4113L1.78052 11.7523L1.79324 11.7772L1.80778 11.8011L2.44853 11.4113ZM4.11001 5.99717L4.46019 6.6604V6.6604L4.11001 5.99717ZM7.17896 4.718L7.38511 5.43912L7.38511 5.43912L7.17896 4.718ZM13.1415 4.14265L13.6718 3.61232L13.4883 3.42879L13.2306 3.39796L13.1415 4.14265ZM11.3703 20.8103L11.7601 20.1695H11.7601L11.3703 20.8103ZM12.5886 21.5515L12.1989 22.1922L12.2227 22.2068L12.2477 22.2195L12.5886 21.5515ZM18.0027 19.89L17.3395 19.5398V19.5398L18.0027 19.89ZM19.2819 16.821L20.003 17.0272V17.0272L19.2819 16.821ZM19.8572 10.8584L20.6019 10.7694L20.5711 10.5117L20.3876 10.3281L19.8572 10.8584ZM22 2L21.4697 1.46967L19.1123 3.82709L19.6426 4.35742L20.1729 4.88775L22.5303 2.53033L22 2ZM13.3562 4.35751L13.8865 4.88783C15.3296 3.44475 17.6692 3.44471 19.1123 4.88775L19.6426 4.35742L20.1729 3.82709C18.1441 1.79822 14.8547 1.79834 12.8259 3.82718L13.3562 4.35751ZM19.6426 4.35742L19.1123 4.88775C20.5553 6.33083 20.5554 8.67058 19.1123 10.1136L19.6426 10.644L20.173 11.1743C22.2018 9.14543 22.2018 5.85593 20.1729 3.82709L19.6426 4.35742ZM3.18962 12.6295L3.83038 12.2397L3.08928 11.0215L2.44853 11.4113L1.80778 11.8011L2.54887 13.0193L3.18962 12.6295ZM4.11001 5.99717L4.46019 6.6604C5.38214 6.17361 6.39541 5.72205 7.38511 5.43912L7.17896 4.718L6.97281 3.99689C5.84911 4.31813 4.73552 4.81877 3.75982 5.33394L4.11001 5.99717ZM7.17896 4.718L7.38511 5.43912C8.89779 5.00667 10.323 4.86844 11.3726 4.83937C11.8962 4.82488 12.3228 4.83762 12.6157 4.85368C12.762 4.8617 12.8747 4.87053 12.9491 4.87716C12.9863 4.88047 13.0139 4.88323 13.0313 4.88505C13.04 4.88596 13.0462 4.88664 13.0497 4.88704C13.0515 4.88724 13.0526 4.88737 13.0531 4.88742C13.0533 4.88745 13.0533 4.88745 13.0532 4.88744C13.0532 4.88744 13.0531 4.88742 13.053 4.88741C13.0529 4.8874 13.0528 4.88738 13.0527 4.88738C13.0526 4.88736 13.0524 4.88734 13.1415 4.14265C13.2306 3.39796 13.2304 3.39794 13.2302 3.39792C13.2301 3.39791 13.2299 3.39788 13.2298 3.39787C13.2295 3.39783 13.2291 3.39779 13.2287 3.39774C13.2279 3.39765 13.227 3.39754 13.2259 3.39741C13.2236 3.39715 13.2207 3.39681 13.2171 3.39641C13.2099 3.3956 13.2 3.39452 13.1876 3.39321C13.1627 3.3906 13.1273 3.38709 13.0822 3.38307C12.9918 3.37503 12.8621 3.36494 12.6978 3.35593C12.3692 3.33791 11.901 3.32417 11.3311 3.33995C10.1939 3.37145 8.63787 3.52089 6.97281 3.99689L7.17896 4.718ZM2.44853 11.4113L3.11654 11.0703C2.31838 9.50665 2.84439 7.51354 4.46019 6.6604L4.11001 5.99717L3.75982 5.33394C1.35962 6.60124 0.640476 9.51882 1.78052 11.7523L2.44853 11.4113ZM11.3703 20.8103L10.9805 21.451L12.1989 22.1922L12.5886 21.5515L12.9784 20.9107L11.7601 20.1695L11.3703 20.8103ZM18.0027 19.89L18.666 20.2402C19.1811 19.2645 19.6818 18.1509 20.003 17.0272L19.2819 16.821L18.5608 16.6149C18.2779 17.6046 17.8263 18.6178 17.3395 19.5398L18.0027 19.89ZM19.2819 16.821L20.003 17.0272C20.479 15.3621 20.6285 13.8061 20.6599 12.6688C20.6757 12.0989 20.662 11.6307 20.644 11.3022C20.635 11.1378 20.6249 11.0081 20.6168 10.9178C20.6128 10.8726 20.6093 10.8373 20.6067 10.8124C20.6054 10.7999 20.6043 10.79 20.6035 10.7828C20.6031 10.7793 20.6028 10.7763 20.6025 10.7741C20.6024 10.773 20.6022 10.772 20.6022 10.7712C20.6021 10.7708 20.6021 10.7705 20.602 10.7702C20.602 10.77 20.602 10.7698 20.602 10.7697C20.602 10.7696 20.6019 10.7694 19.8572 10.8584C19.1126 10.9475 19.1125 10.9474 19.1125 10.9472C19.1125 10.9472 19.1125 10.947 19.1125 10.947C19.1125 10.9468 19.1125 10.9467 19.1125 10.9467C19.1124 10.9466 19.1124 10.9466 19.1125 10.9469C19.1125 10.9473 19.1127 10.9484 19.1129 10.9502C19.1133 10.9538 19.1139 10.9599 19.1148 10.9686C19.1167 10.9861 19.1194 11.0136 19.1227 11.0508C19.1294 11.1252 19.1382 11.2379 19.1462 11.3843C19.1623 11.6772 19.175 12.1038 19.1605 12.6273C19.1315 13.6769 18.9932 15.1022 18.5608 16.6149L19.2819 16.821ZM12.5886 21.5515L12.2477 22.2195C14.4811 23.3595 17.3987 22.6404 18.666 20.2402L18.0027 19.89L17.3395 19.5398C16.4864 21.1556 14.4933 21.6816 12.9296 20.8835L12.5886 21.5515ZM13.1415 4.14265L12.6112 4.67298L19.3269 11.3888L19.8572 10.8584L20.3876 10.3281L13.6718 3.61232L13.1415 4.14265ZM3.18962 12.6295L2.54887 13.0193C4.64437 16.464 7.53587 19.3555 10.9805 21.451L11.3703 20.8103L11.7601 20.1695C8.52051 18.1988 5.80113 15.4794 3.83038 12.2397L3.18962 12.6295Z"/></svg><h3>Trabajo limpio</h3><p>Lo dejamos todo recogido al terminar.</p></div></div>
+</div></section>
+
+<div class="band"><div class="w">
+  <div class="dk dark">
+    <div class="ph"><img src="/pintores-cano/img/salon.jpg" alt="" loading="lazy"></div>
+    <div class="tx">
+      <h2>Así nos valoran <em>nuestros clientes</em></h2>
+      <p>Tenemos un <b>5,0 en Google</b>. Pregunta a quien ya nos ha llamado.</p>
+      <div class="stats"><div><b>5,0<svg class="ic" viewBox="0 0 24 24"><path d="M6.67589 7.62805L6.03954 7.77203C3.57986 8.32856 2.35002 8.60682 2.05742 9.54773C1.76482 10.4886 2.60325 11.4691 4.2801 13.4299L4.71392 13.9372C5.19043 14.4944 5.42868 14.773 5.53586 15.1177C5.64305 15.4624 5.60703 15.8341 5.53498 16.5776L5.4694 17.2544C5.21588 19.8706 5.08912 21.1787 5.85515 21.7602C6.62118 22.3417 7.77268 21.8115 10.0757 20.7512L10.6715 20.4768C11.3259 20.1755 11.6531 20.0248 12 20.0248C12.3469 20.0248 12.6741 20.1755 13.3285 20.4768L13.9243 20.7512C16.2273 21.8115 17.3788 22.3417 18.1449 21.7602C18.9109 21.1787 18.7841 19.8706 18.5306 17.2544L18.465 16.5776C18.393 15.8341 18.357 15.4624 18.4641 15.1177C18.5713 14.773 18.8096 14.4944 19.2861 13.9372L19.7199 13.4299C21.3968 11.4691 22.2352 10.4886 21.9426 9.54773C21.65 8.60682 20.4201 8.32856 17.9605 7.77203L17.3241 7.62805C16.6251 7.4699 16.2757 7.39083 15.9951 7.17781C15.7144 6.96479 15.5345 6.64193 15.1745 5.99623L14.8468 5.40837C13.5802 3.13612 12.9469 2 12 2C11.0531 2 10.4198 3.13613 9.15316 5.40838L8.82547 5.99623C8.46553 6.64194 8.28555 6.96479 8.00494 7.17781C7.72433 7.39083 7.37485 7.4699 6.67589 7.62805Z"/></svg></b><span>valoración<br>en Google</span></div><div><b>Gijón</b><span>y alrededores</span></div></div>
+    </div>
+  </div>
+</div></div>
+
+<section style="padding-top:0"><div class="w">
+  <span class="eyebrow" style="text-align:center">Cómo trabajamos</span>
+  <h2 class="c" style="text-align:center">Así de <em>fácil</em></h2>
+  <div class="steps"><div class="st"><span class="k"><svg class="ic" viewBox="0 0 24 24"><path d="M22 12C22 17.5228 17.5228 22 12 22C10.4003 22 8.88837 21.6244 7.54753 20.9565C7.19121 20.7791 6.78393 20.72 6.39939 20.8229L4.17335 21.4185C3.20701 21.677 2.32295 20.793 2.58151 19.8267L3.17712 17.6006C3.28001 17.2161 3.22094 16.8088 3.04346 16.4525C2.37562 15.1116 2 13.5997 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z"/><path stroke-linecap="round" d="M12 16V8"/><path stroke-linecap="round" d="M8 14V10"/><path stroke-linecap="round" d="M16 14V10"/></svg></span><h3>Nos escribes</h3><p>Por WhatsApp o por teléfono. Si mandas fotos, mejor.</p></div><div class="st"><span class="k"><svg class="ic" viewBox="0 0 24 24"><path d="M7.24502 2H16.755C17.9139 2 18.4933 2 18.9606 2.16261C19.8468 2.47096 20.5425 3.18719 20.842 4.09946C21 4.58055 21 5.17705 21 6.37006V20.3742C21 21.2324 20.015 21.6878 19.3919 21.1176C19.0258 20.7826 18.4742 20.7826 18.1081 21.1176L17.625 21.5597C16.9834 22.1468 16.0166 22.1468 15.375 21.5597C14.7334 20.9726 13.7666 20.9726 13.125 21.5597C12.4834 22.1468 11.5166 22.1468 10.875 21.5597C10.2334 20.9726 9.26659 20.9726 8.625 21.5597C7.98341 22.1468 7.01659 22.1468 6.375 21.5597L5.8919 21.1176C5.52583 20.7826 4.97417 20.7826 4.6081 21.1176C3.985 21.6878 3 21.2324 3 20.3742V6.37006C3 5.17705 3 4.58055 3.15795 4.09946C3.45748 3.18719 4.15322 2.47096 5.03939 2.16261C5.50671 2 6.08614 2 7.24502 2Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M9.5 10.4L10.9286 12L14.5 8"/><path stroke-linecap="round" d="M7.5 15.5H16.5"/></svg></span><h3>Te damos precio</h3><p>Lo vemos y te damos presupuesto cerrado.</p></div><div class="st"><span class="k"><svg class="ic" viewBox="0 0 24 24"><path d="M6 4.5C6 5.43462 6 5.90192 6.20096 6.25C6.33261 6.47803 6.52197 6.66739 6.75 6.79904C7.09808 7 7.56538 7 8.5 7H15.5C16.4346 7 16.9019 7 17.25 6.79904C17.478 6.66739 17.6674 6.47803 17.799 6.25C18 5.90192 18 5.43462 18 4.5M6 4.5C6 3.56538 6 3.09808 6.20096 2.75C6.33261 2.52197 6.52197 2.33261 6.75 2.20096C7.09808 2 7.56538 2 8.5 2H15.5C16.4346 2 16.9019 2 17.25 2.20096C17.478 2.33261 17.6674 2.52197 17.799 2.75C18 3.09808 18 3.56538 18 4.5M6 4.5H5.5M18 4.5H19.0449C19.9347 4.5 20.3795 4.5 20.7327 4.63903C21.249 4.84232 21.6577 5.25099 21.861 5.76733C22 6.12047 22 6.56535 22 7.4551C22 8.232 22 8.62044 21.8858 8.94369C21.719 9.41611 21.3809 9.8087 20.9384 10.0438C20.6357 10.2046 20.2516 10.2623 19.4833 10.3775L15.4066 10.989C13.7816 11.2328 12.969 11.3546 12.4845 11.9173C12.1033 12.3599 12.022 12.9628 12.0047 14H12M12 14C12.9428 14 13.4142 14 13.7071 14.2929C14 14.5858 14 15.0572 14 16V20C14 20.9428 14 21.4142 13.7071 21.7071C13.4142 22 12.9428 22 12 22C11.0572 22 10.5858 22 10.2929 21.7071C10 21.4142 10 20.9428 10 20V16C10 15.0572 10 14.5858 10.2929 14.2929C10.5858 14 11.0572 14 12 14Z" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/></svg></span><h3>Pintamos</h3><p>En la fecha acordada y dejándolo todo limpio.</p></div></div>
+</div></section>
+
+<section id="trabajos" style="padding-top:0"><div class="w">
+  <span class="eyebrow" style="text-align:center">Trabajos</span>
+  <h2 class="c" style="text-align:center">Algunos de nuestros <em>trabajos</em></h2>
+  <div class="gal"><div class="w2 t2"><img src="/pintores-cano/img/salon.jpg" alt="Salón pintado" loading="lazy"></div><div class=""><img src="/pintores-cano/img/cocina.jpg" alt="Cocina pintada" loading="lazy"></div><div class="t2"><img src="/pintores-cano/img/pintor.jpg" alt="Pintando un salón" loading="lazy"></div><div class=""><img src="/pintores-cano/img/rustico.jpg" alt="Casa pintada" loading="lazy"></div><div class="w2"><img src="/pintores-cano/img/terraza.jpg" alt="Terraza exterior" loading="lazy"></div></div>
+  <p class="note">Fotos de muestra. En tu web irían las fotos de tus obras.</p>
+</div></section>
+
+<section id="faq" style="padding-top:0"><div class="w">
+  <h2 class="c" style="text-align:center">Lo que más <em>nos preguntan</em></h2>
+  <div class="faq"><details open><summary>¿En qué zonas trabajáis?<i><svg><use href="#pl"/></svg></i></summary><p>En Gijón y alrededores. Pregúntanos por tu zona.</p></details><details><summary>¿El presupuesto tiene compromiso?<i><svg><use href="#pl"/></svg></i></summary><p>No. Nos cuentas qué necesitas y te damos precio. Tú decides después.</p></details><details><summary>¿Quitáis el gotelé?<i><svg><use href="#pl"/></svg></i></summary><p>Sí. Alisamos las paredes y las dejamos listas para pintar.</p></details><details><summary>¿Pintáis fachadas y comunidades?<i><svg><use href="#pl"/></svg></i></summary><p>Sí. Fachadas, terrazas, portales y escaleras de comunidades.</p></details><details><summary>¿Cómo pido presupuesto?<i><svg><use href="#pl"/></svg></i></summary><p>Escríbenos por WhatsApp al 641 83 06 46 con fotos de lo que quieres pintar.</p></details></div>
+</div></section>
+
+<section class="cta" id="contacto"><div class="w"><div class="ct">
+  <h2>¿Toca <em>pintar</em>?</h2>
+  <p>Mándanos unas fotos por WhatsApp y te decimos precio.</p>
+  <div class="bt">
+    <a class="btn b-wa" href="https://wa.me/34641830646?text=Hola%2C%20quiero%20pedir%20presupuesto" target="_blank" rel="noopener"><svg class="wa-ic"><use href="#wa"/></svg>Escribir por WhatsApp</a>
+    <a class="btn b-ghost" href="tel:+34641830646">Llamar al 641 83 06 46</a>
+  </div>
+</div></div></section>
+
+<footer><div class="w">
+  <div class="fg">
+    <div><a class="logo" href="#"><span class="mk"><svg class="ic" viewBox="0 0 24 24"><path d="M6 4.5C6 5.43462 6 5.90192 6.20096 6.25C6.33261 6.47803 6.52197 6.66739 6.75 6.79904C7.09808 7 7.56538 7 8.5 7H15.5C16.4346 7 16.9019 7 17.25 6.79904C17.478 6.66739 17.6674 6.47803 17.799 6.25C18 5.90192 18 5.43462 18 4.5M6 4.5C6 3.56538 6 3.09808 6.20096 2.75C6.33261 2.52197 6.52197 2.33261 6.75 2.20096C7.09808 2 7.56538 2 8.5 2H15.5C16.4346 2 16.9019 2 17.25 2.20096C17.478 2.33261 17.6674 2.52197 17.799 2.75C18 3.09808 18 3.56538 18 4.5M6 4.5H5.5M18 4.5H19.0449C19.9347 4.5 20.3795 4.5 20.7327 4.63903C21.249 4.84232 21.6577 5.25099 21.861 5.76733C22 6.12047 22 6.56535 22 7.4551C22 8.232 22 8.62044 21.8858 8.94369C21.719 9.41611 21.3809 9.8087 20.9384 10.0438C20.6357 10.2046 20.2516 10.2623 19.4833 10.3775L15.4066 10.989C13.7816 11.2328 12.969 11.3546 12.4845 11.9173C12.1033 12.3599 12.022 12.9628 12.0047 14H12M12 14C12.9428 14 13.4142 14 13.7071 14.2929C14 14.5858 14 15.0572 14 16V20C14 20.9428 14 21.4142 13.7071 21.7071C13.4142 22 12.9428 22 12 22C11.0572 22 10.5858 22 10.2929 21.7071C10 21.4142 10 20.9428 10 20V16C10 15.0572 10 14.5858 10.2929 14.2929C10.5858 14 11.0572 14 12 14Z" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/></svg></span><span><strong>PINTORES CANO</strong><small>PINTORES EN GIJÓN</small></span></a><p class="fsub">Pintores en Gijón y alrededores.</p></div>
+    <div><h4>Páginas</h4><ul><li><a href="#servicios">Servicios</a></li><li><a href="#empresa">Nosotros</a></li><li><a href="#trabajos">Trabajos</a></li><li><a href="#faq">Preguntas</a></li></ul></div>
+    <div><h4>Contacto</h4><ul><li><svg class="ic" viewBox="0 0 24 24"><path d="M22 12C22 17.5228 17.5228 22 12 22C10.4003 22 8.88837 21.6244 7.54753 20.9565C7.19121 20.7791 6.78393 20.72 6.39939 20.8229L4.17335 21.4185C3.20701 21.677 2.32295 20.793 2.58151 19.8267L3.17712 17.6006C3.28001 17.2161 3.22094 16.8088 3.04346 16.4525C2.37562 15.1116 2 13.5997 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z"/><path stroke-linecap="round" d="M12 16V8"/><path stroke-linecap="round" d="M8 14V10"/><path stroke-linecap="round" d="M16 14V10"/></svg><a href="https://wa.me/34641830646?text=Hola%2C%20quiero%20pedir%20presupuesto" target="_blank" rel="noopener">WhatsApp</a></li><li><svg class="ic" viewBox="0 0 24 24"><path stroke-linecap="round" d="M14 2C14 2 16.2 2.2 19 5C21.8 7.8 22 10 22 10"/><path stroke-linecap="round" d="M14.207 5.53516C14.207 5.53516 15.197 5.818 16.6819 7.30292C18.1668 8.78785 18.4497 9.7778 18.4497 9.7778"/><path stroke-linecap="round" d="M10.6866 6.4791L10.0376 5.31617C9.15317 3.73144 6.93076 3.54428 5.53781 4.93723C4.7008 5.77423 4.04952 6.7996 4.00655 7.93309C3.93421 9.84122 4.41713 13.0817 7.6677 16.3323C10.9183 19.5829 14.1588 20.0658 16.0669 19.9934C17.2004 19.9505 18.2258 19.2992 19.0628 18.4622C20.4557 17.0692 20.2686 14.8468 18.6838 13.9624L17.5209 13.3134C16.4714 12.7277 15.0947 12.9628 14.1722 13.8853C14.1722 13.8853 13.0532 15.0042 11.0245 12.9755C8.99578 10.9467 10.1147 9.8278 10.1147 9.8278C11.0372 8.90533 11.2723 7.52858 10.6866 6.4791Z"/></svg><a href="tel:+34641830646">641 83 06 46</a></li></ul></div>
+    <div><h4>Dónde estamos</h4><ul><li><svg class="ic" viewBox="0 0 24 24"><path d="M13.4629 21.6744C12.5343 22.1085 11.4657 22.1085 10.5371 21.6744C6.55332 19.8124 4 14.6055 4 10.1433C4 5.64588 7.58172 2 12 2C16.4183 2 20 5.64588 20 10.1433C20 14.6055 17.4467 19.8124 13.4629 21.6744Z"/><circle cx="12" cy="10" r="3"/></svg><span>C. Juan Alvargonzález, 25<br>33208 Gijón</span></li></ul>
+      <div class="map"><iframe title="Mapa" loading="lazy" src="https://maps.google.com/maps?q=Calle%20Juan%20Alvargonz%C3%A1lez%2025%2C%2033208%20Gij%C3%B3n&z=15&output=embed"></iframe></div></div>
+  </div>
+  <div class="fb"><span>© 2026 Pintores Cano</span><span>Aviso legal · Privacidad · Cookies</span></div>
+</div></footer>
+
+<a class="float" href="https://wa.me/34641830646?text=Hola%2C%20quiero%20pedir%20presupuesto" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg><use href="#wa"/></svg></a>
+</body>
+</html>
