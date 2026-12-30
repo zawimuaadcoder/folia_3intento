@@ -166,7 +166,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:10px 0 30px}
     <p><b>Liga.</b> 4 vueltas, cada pareja juega 4 veces, 12 partidos en total. El que no juega, descansa.</p>
     <p><b>Puntos.</b> Victoria 3, empate 1, derrota 0. Si hay empate a puntos, cuenta la diferencia de goles y luego los goles a favor.</p>
     <p><b>Final.</b> Al acabar la liga, 1º contra 2º a un partido. Si empatan, penaltis.</p>
-    <p><b>Equipos.</b> Con el botón de equipos al azar, cada uno juega con el que le toque.</p>
+    <p><b>Equipos.</b> Con el botón de equipos al azar, cada uno juega con el que le toque entre los 12 mejores clubes de Champions de FC 26. Real Madrid, Barcelona, PSG, Liverpool, Man City, Arsenal, Bayern, Atlético, Chelsea, Napoli, Newcastle y Dortmund. Nunca os toca el mismo.</p>
     <p><b>Farolillo rojo.</b> El último de la liga paga lo que acordéis antes de empezar.</p>
     <p><b>Errores.</b> Un resultado se puede borrar durante 7 días con la ×.</p>
    </div>
@@ -183,7 +183,7 @@ const H={apikey:KEY,"Content-Type":"application/json"};
 const P=["Zawi","Ilyas","Ashraf"];
 const VUELTAS=4, PAIRS=[["Zawi","Ilyas"],["Ilyas","Ashraf"],["Ashraf","Zawi"]];
 const LIGA_TOTAL=VUELTAS*PAIRS.length;
-const TEAMS=["Real Madrid","Barcelona","Man City","Liverpool","Arsenal","Bayern","PSG","Inter","Milan","Juventus","Atlético","Dortmund","Napoli","Chelsea","Man United","Leverkusen","Benfica","Porto","Sporting","Ajax","Tottenham","Newcastle","Aston Villa","Marruecos","España","Francia","Argentina","Brasil","Portugal","Inglaterra","Alemania","Italia"];
+const TEAMS=["Real Madrid","Barcelona","PSG","Liverpool","Man City","Arsenal","Bayern","Atlético","Chelsea","Napoli","Newcastle","Dortmund"];
 let all=[],cur=[],temporada=1,manualT=false,ga=0,gb=0,ta="",tb="",pen=null,busy=false;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
